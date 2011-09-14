@@ -1,1 +1,1 @@
-Welcome to the capybara-webkit wiki!
+capybara-webkit depends on QT. You may need to [install it](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-QT).
