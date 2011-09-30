@@ -1,4 +1,4 @@
-capybara-webkit depends on a WebKit implementation from Qt, a cross-platform
+capybara-webkit depends on a WebKit implementation from Qt (version >= 4.6), a cross-platform
 development toolkit. You'll need to download the Qt libraries to build and
 install the gem.
 
