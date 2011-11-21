@@ -20,7 +20,7 @@ Download the [non-debug Cocoa package](http://qt.nokia.com/downloads/qt-for-open
 
 ### Ubuntu
 
-    apt-get install libqt4-dev
+    apt-get install libqt4-dev libqtwebkit-dev
 
 ### Fedora
 
