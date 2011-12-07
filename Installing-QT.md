@@ -21,6 +21,10 @@ Download the [non-debug Cocoa package](http://qt.nokia.com/downloads/qt-for-open
 
     apt-get install libqt4-dev libqtwebkit-dev
 
+### Ubuntu 10.04 LTS
+
+    apt-get install libqt4-dev
+
 ### Debian Stable
 
     apt-get install libqt4-dev
