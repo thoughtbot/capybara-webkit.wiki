@@ -25,9 +25,9 @@ Using this 4.8.0 release will result in errors like:
     Referenced from: /Library/Frameworks/QtWebKit.framework/Versions/4/QtWebKit
     Expected in: /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
 
-So try an older release (e.g., [4.7.4](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.4.dmg)) if you're running on Snow Leopard.
+So try an older release (e.g., [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg)) if you're running on Snow Leopard.
 
-http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.4.dmg
+http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg
 
 ### Ubuntu
 
