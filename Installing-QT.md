@@ -49,6 +49,10 @@ http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg
 
     emerge x11-libs/qt-webkit
 
+### Arch Linux
+
+    pacman -S qt qtwebkit
+
 ### Other Linux distributions
 
 [Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
