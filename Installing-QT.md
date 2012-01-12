@@ -15,19 +15,13 @@ If that doesn't work, try building it from source (which can take more than an h
 
 ### OS X < 10.7
 
-Download the [non-debug Cocoa package](http://qt.nokia.com/downloads/qt-for-open-source-cpp-development-on-mac-os-x) (the smaller of the two downloads).
-
-NOTE: The 4.8.0 release was bundled for OS X Lion only (see: https://bugreports.qt.nokia.com/browse/QTBUG-23157)
-
-Using this 4.8.0 release will result in errors like:
+The 4.8.0 release was bundled for OS X Lion only (see: https://bugreports.qt.nokia.com/browse/QTBUG-23157). Using the 4.8.0 release will result in errors like:
 
     dyld: Symbol not found: _kCFWebServicesProviderDefaultDisplayNameKey
     Referenced from: /Library/Frameworks/QtWebKit.framework/Versions/4/QtWebKit
     Expected in: /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
 
-So try an older release (e.g., [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg)) if you're running on Snow Leopard.
-
-http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg
+Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) release until this is remedied. 
 
 ### Ubuntu
 
