@@ -18,7 +18,7 @@ Install Qt via [macports](http://www.macports.org/).
 
     sudo port install qt4-mac-devel
 
-It tooked over three hours on i5 2.3 GHz with 8GB RAM, becouse it's compiling the Qt libraries
+It took over three hours on i5 2.3 GHz with 8GB RAM, because it's compiling the Qt libraries.
 
 ### OS X < 10.7
 
