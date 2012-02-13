@@ -4,7 +4,7 @@ development toolkit. You'll need to download the Qt libraries to build and insta
 If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against Qt3. Either uninstall Qt3, or make sure that the `qmake` in your `PATH` links to Qt4.
 
 ### OS X Lion 10.7
-
+#### Homebrew
 Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First try installing the built binary with:
 
     brew install qt
@@ -12,6 +12,13 @@ Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First try installin
 If that doesn't work, try building it from source (which can take more than an hour):
 
     brew install qt --build-from-source
+
+#### Macports
+Install Qt via [macports](http://www.macports.org/).
+
+    sudo port install qt4-mac-devel
+
+It tooked over three hours on i5 2.3 GHz with 8GB RAM, becouse it's compiling the Qt libraries
 
 ### OS X < 10.7
 
