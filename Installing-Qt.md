@@ -54,6 +54,10 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
     pacman -S qt qtwebkit
 
+### openSUSE 11.4
+
+    sudo zypper in libqt4-devel libQtWebKit-devel
+
 ### Other Linux distributions
 
 [Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
