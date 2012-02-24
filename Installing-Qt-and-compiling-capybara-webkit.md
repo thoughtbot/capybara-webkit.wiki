@@ -46,6 +46,10 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
     yum install qt-webkit-devel
 
+If you are using a recent version of Fedora, the ```qmake``` executable is now called ```qmake-qt4```. This will cause the gem installation to fail. So you need to add an environment variable your profile or the system profile.
+
+    export QMAKE=/usr/bin/qmake-qt4
+
 ### Gentoo Linux
 
     emerge x11-libs/qt-webkit
