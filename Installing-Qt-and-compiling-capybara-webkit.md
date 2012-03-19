@@ -65,3 +65,9 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 ### Other Linux distributions
 
 [Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
+
+### Windows
+
+You need to install QT 4.7.x OpenSource edition (with support for mingw32) AND add Qt's bin directory to path.
+
+[Download](http://qt.nokia.com/downloads/windows-cpp)
