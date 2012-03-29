@@ -5,8 +5,9 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 
 ### OS X Lion 10.7
 #### Homebrew
-Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First try installing the built binary with:
+Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First update the formulas, then try installing the built binary with:
 
+    brew update
     brew install qt
 
 If that doesn't work, try building it from source (which can take more than an hour):
