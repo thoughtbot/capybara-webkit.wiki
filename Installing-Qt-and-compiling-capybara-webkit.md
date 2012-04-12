@@ -31,6 +31,8 @@ The 4.8.0 release was bundled for OS X Lion only (see: https://bugreports.qt.nok
 
 Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) release until this is remedied. 
 
+**An updated homebrew formula for qt will now install a snow-leopard compatible 4.8.1 release.  'brew install qt' now works on OS X 10.6**
+
 ### Ubuntu
 
     sudo apt-get install libqt4-dev libqtwebkit-dev
