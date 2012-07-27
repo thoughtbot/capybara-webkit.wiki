@@ -3,6 +3,26 @@ development toolkit. You'll need to download the Qt libraries to build and insta
 
 If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against Qt3. Either uninstall Qt3, or make sure that the `qmake` in your `PATH` links to Qt4.
 
+### OS X Mountain Lion 10.8
+#### Homebrew
+Install Qt via [homebrew](http://mxcl.github.com/homebrew/).
+Regular procedure is, first update the formulas, then try installing the built binary with:
+
+    brew update
+    brew install qt
+
+If that doesn't work, try building it from source (which can take more than an hour):
+
+    brew install qt --build-from-source
+
+For now, just after the release of Mountain Lion, QtWebKit doesn't build. So there is a workaround patch submitted to homebrew and probably will be incorporated. Meanwhile, you can use [this formula](https://raw.github.com/mattyr/homebrew/0db4389e03a0154d4f91c169012683300cf85794/Library/Formula/qt.rb) by,
+
+    brew edit qt
+    # replace everything with the contents at the link above, save and quit
+    brew install qt --build-from-source
+
+will do a trick.
+
 ### OS X Lion 10.7
 #### Homebrew
 Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First update the formulas, then try installing the built binary with:
