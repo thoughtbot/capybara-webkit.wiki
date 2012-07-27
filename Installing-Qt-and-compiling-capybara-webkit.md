@@ -15,8 +15,6 @@ If that doesn't work, try building it from source (which can take more than an h
 
     brew install qt --build-from-source
 
-For now, just after the release of Mountain Lion, QtWebKit doesn't build. So, try build from source.
-
 ### OS X Lion 10.7
 #### Homebrew
 Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First update the formulas, then try installing the built binary with:
