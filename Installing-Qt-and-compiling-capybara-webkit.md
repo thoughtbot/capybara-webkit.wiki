@@ -5,7 +5,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 
 ### OS X Mountain Lion 10.8
 #### Homebrew
-Install Qt via [homebrew](http://mxcl.github.com/homebrew/).
+Install Qt via [homebrew](http://mxcl.github.com/homebrew/). Grab latest Qt Formula (newer than this commit: https://github.com/mxcl/homebrew/commit/2547ffd)
 Regular procedure is, first update the formulas, then try installing the built binary with:
 
     brew update
@@ -15,13 +15,7 @@ If that doesn't work, try building it from source (which can take more than an h
 
     brew install qt --build-from-source
 
-For now, just after the release of Mountain Lion, QtWebKit doesn't build. So there is a workaround patch submitted to homebrew and probably will be incorporated. Meanwhile, you can use [this formula](https://raw.github.com/mattyr/homebrew/0db4389e03a0154d4f91c169012683300cf85794/Library/Formula/qt.rb) by,
-
-    brew edit qt
-    # replace everything with the contents at the link above, save and quit
-    brew install qt --build-from-source
-
-will do a trick.
+For now, just after the release of Mountain Lion, QtWebKit doesn't build. So, try build from source.
 
 ### OS X Lion 10.7
 #### Homebrew
