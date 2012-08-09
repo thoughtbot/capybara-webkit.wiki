@@ -93,6 +93,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 ### Windows
 
-You need to install QT 4.7.x OpenSource edition (with support for mingw32) AND add Qt's bin directory to path.
+You need a working Ruby installation with proper mingw32 compilation toolchain. You can use RubyInstaller and its DevKit available [here](http://rubyinstaller.org/downloads).
+You also need to install QT 4.7.x OpenSource edition (with support for mingw32) AND add Qt's bin directory to path.
 
 [Download](http://qt.nokia.com/downloads/windows-cpp)
