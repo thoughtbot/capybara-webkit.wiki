@@ -95,6 +95,10 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 [Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
 
+### FreeBSD
+
+    Install the webkit library port from /usr/ports/www/qt4-webkit.
+
 ### Windows
 
 You need a working Ruby installation with proper mingw32 compilation toolchain. You can use RubyInstaller and its DevKit available [here](http://rubyinstaller.org/downloads).
