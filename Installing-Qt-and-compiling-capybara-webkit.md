@@ -97,7 +97,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 ### FreeBSD
 
-    Install the webkit library port from /usr/ports/www/qt4-webkit.
+Install the webkit library port from /usr/ports/www/qt4-webkit.
 
 ### Windows
 
