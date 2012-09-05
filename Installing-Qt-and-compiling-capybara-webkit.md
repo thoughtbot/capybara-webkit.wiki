@@ -87,6 +87,10 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
     yum install --enablerepo=atrpms-testing qt47-webkit-devel
     export QMAKE=/usr/bin/qmake-qt47
 
+### CentOS 6.3
+
+    You cannot use qt47, it will conflict with the qt version that comes with 6.3. To be able to compile I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
+
 ### Other Linux distributions
 
 [Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
