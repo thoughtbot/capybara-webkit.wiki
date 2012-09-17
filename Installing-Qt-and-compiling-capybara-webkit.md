@@ -15,7 +15,8 @@ If that doesn't work, try building it from source (which can take more than an h
 
     brew install qt --build-from-source
 
-Mountain Lion doesn't include X11, you need to install it from http://xquartz.macosforge.org/landing/
+#### X11
+Mountain Lion doesn't include X11. Cucumber requires `xvfb`, a headless X Server. Install X11 from http://xquartz.macosforge.org/landing/
 
 ### OS X Lion 10.7
 #### Homebrew
