@@ -93,7 +93,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     You cannot use qt47, it will conflict with the qt version that comes with 6.3. To be able to compile I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
 
-## CentOS 5.8 (and possibly below)
+### CentOS 5.8 (and possibly below)
 
     vim /etc/yum.repos.d/atrpms-testing.repo
 
