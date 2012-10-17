@@ -93,6 +93,33 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     You cannot use qt47, it will conflict with the qt version that comes with 6.3. To be able to compile I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
 
+## CentOS 5.8 (and possibly below)
+
+    vim /etc/yum.repos.d/atrpms-testing.repo
+
+Copy & paste the following into vim:
+
+    [atrpms-testing]
+    name=EL $releasever - $basearch - ATrpms
+    baseurl=http://dl.atrpms.net/el$releasever-$basearch/atrpms/testing
+    gpgkey=http://ATrpms.net/RPM-GPG-KEY.atrpms
+    gpgcheck=1
+    enabled=0
+
+Save & close the file (`:wq`) and run the following:
+
+    rpm --import http://packages.atrpms.net/RPM-GPG-KEY.atrpms
+    yum --enablerepo=atrpms-testing install qt47-webkit-devel qt47-devel sqlite
+    vim /etc/profile.d/qt.sh
+    export PATH=$PATH:/usr/lib/qt47/bin
+    export QMAKE=/usr/lib/qt47/bin/qmake-qt47
+
+And finally, to install capybara-webkit (since for some reason remote install fails):
+
+    gem fetch capybara-webkit
+    gem install capybara-webkit.*.gem
+    rm capybara-webkit.*.gem
+
 ### Other Linux distributions
 
 [Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
