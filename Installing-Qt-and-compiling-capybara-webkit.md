@@ -131,6 +131,6 @@ Install the webkit library port from /usr/ports/www/qt4-webkit.
 ### Windows
 
 You need a working Ruby installation with proper mingw32 compilation toolchain. You can use RubyInstaller and its DevKit available [here](http://rubyinstaller.org/downloads).
-You also need to install QT 4.7.x OpenSource edition (with support for mingw32) AND add Qt's bin directory to path.
+You also need to install QT 4.7.x or higher OpenSource edition (with support for mingw32) AND add Qt's bin directory to path.
 
-[Download](http://qt.nokia.com/downloads/windows-cpp)
+[Download](http://qt-project.org/downloads)
