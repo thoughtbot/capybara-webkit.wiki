@@ -130,7 +130,75 @@ Install the webkit library port from /usr/ports/www/qt4-webkit.
 
 ### Windows
 
-You need a working Ruby installation with proper mingw32 compilation toolchain. You can use RubyInstaller and its DevKit available [here](http://rubyinstaller.org/downloads).
-You also need to install QT 4.7.x or higher OpenSource edition (with support for mingw32) AND add Qt's bin directory to path.
+You need a working Ruby installation that behaves well with a proper mingw32 compilation toolchain. 
 
-[Download](http://qt-project.org/downloads)
+Download the latest Ruby version and DevKit from [here](http://rubyinstaller.org/downloads), the compilation toolchain you need is Qt libraries v4.8.4 for Windows or higher, from [here](http://qt-project.org/downloads). You'll also need a code editor or IDE (eg, [here](http://rubyonrails.org/ecosystem)).
+
+Avoid installing in directory paths that have directory names with 'white space'.  eg, C:\Ruby193 is good, whereas avoid C:\Program Files\Ruby193 because it has a 'whitespace' between _Program_ and _Files_.
+
+
+Step-by-step instructions.
+
+1) Install Ruby and DevKit:
+
+eg, C:\Ruby193  and  C:\DevKit
+
+2) Install Qt libraries v4.8.x for Windows , 
+
+eg C:\Qt\4.8.4
+
+3) Run the DevKit installation scripts following the very clear directions for this step available [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit)
+
+4) Update some system paths, eg if you install Ruby, DevKit and Qt in the directories shown above:
+
+      From ‘Start’, right click ‘Computer’, click ‘Advanced System Settings’, [if prompted, allow systemadvancedproperties.exe to run], click ‘Advanced’ tab, click ‘Environment variables…’ button, select ‘Path’ under user variables, click ‘edit’, and enter the following: C:\Ruby193\bin; c:\qt\4.8.4\bin;c:\devkit;c:\devkit\bin
+
+5) Perform the famous [Frommel Workaround](https://bugreports.qt-project.org/browse/QTBUG-27237):
+
+     Launch your favorite [code editor or IDE](http://rubyonrails.org/ecosystem) and do the following:
+
+     a) open the qmake.conf of your platform (for me its C:\Qt\4.8.4\mkspecs\win32-g++)
+
+     b) find the line beginning with QMAKE_IDC
+
+     c) add the following line after the QMAKE_IDC line:
+
+        QMAKE_RCC = $$[QT_INSTALL_BINS]$${DIR_SEPARATOR}rcc.exe
+
+     d) save file and close editor
+
+7) Open a command line in a window
+
+     Start > Run > Open cmd
+
+8) Clone latest version of capybara-webkit from Github:
+
+     $ git clone git://github.com/thoughtbot/capybara-webkit.git
+
+9) Bundle/Install capybara-webkit version:
+
+     $ cd ruby193\capybara-webkit
+
+     $ bundle install
+
+10) Access the full Msys/MinGW environment:
+
+     $ cd devkit
+
+     $ devkitvars.bat
+
+(Running devkitvars at this step is crucial, even though you may have run it previously at step 4 above.)
+
+11) Compile the capybara-webkit within same cmd session as (10), run devkitvars again if you closed the cmd session before performing the following command:
+
+     $ cd ruby193\capybara-webkit
+
+     $ bundle exec rake build
+
+12) Install the capybara-webkit gem:
+
+     $ gem install capybara-webkit  
+
+13) Smoke if you've got 'em
+
+Discuss further on the capybara-webkit google group [here](https://groups.google.com/forum/?hl=en&fromgroups=#!topic/capybara-webkit/2tnnGLkrQkU)
