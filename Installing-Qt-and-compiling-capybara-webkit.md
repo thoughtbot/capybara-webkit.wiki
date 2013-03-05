@@ -4,6 +4,12 @@ development toolkit. You'll need to download the Qt libraries to build and insta
 If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against Qt3. Either uninstall Qt3, or make sure that the `qmake` in your `PATH` links to Qt4.
 
 ### OS X Mountain Lion 10.8
+
+#### QT Official Distribution
+Go to the [QT Downloads Page](http://qt-project.org/downloads) and download _Qt libraries 4.8.4 for Mac (185 MB)_ and _debug libraries (480 MB)_
+
+Open the `dmg` files and install.
+
 #### Homebrew
 Install Qt via [homebrew](http://mxcl.github.com/homebrew/). Grab latest Qt Formula (newer than this commit: https://github.com/mxcl/homebrew/commit/2547ffd)
 Regular procedure is, first update the formulas, then try installing the built binary with:
