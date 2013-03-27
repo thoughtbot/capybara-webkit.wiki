@@ -53,7 +53,7 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
 **An updated homebrew formula for qt will now install a snow-leopard compatible 4.8.1 release.  'brew install qt' now works on OS X 10.6**
 
-### Debian/Ubuntu
+### Debian (testing, unstable) / Ubuntu
 
     sudo apt-get install libqtwebkit-dev
 
@@ -63,7 +63,11 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
 ### Debian Stable
 
+Debian stable (squeeze) only has qt 4.6. You either need to revert to capybara-webkit 0.12 and
+
     sudo apt-get install libqt4-dev
+
+or install qt 4.8 from source.
 
 ### Fedora
 
