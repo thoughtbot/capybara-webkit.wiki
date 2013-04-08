@@ -129,6 +129,16 @@ And finally, to install capybara-webkit (since for some reason remote install fa
     gem fetch capybara-webkit
     gem install capybara-webkit.*.gem
     rm capybara-webkit.*.gem
+(If it comes with an error regarding "cannot find linux-g++" then it needs a symlink.):
+
+
+    ln -s /usr/lib64/qt47/bin/qmake /usr/lib/qt47/bin/qmake (might need to create those empty directory to fake it)
+    ln -s /usr/lib64/qt47/bin/qmake-qt47 /usr/lib/qt47/bin/qmake-qt47 (might need to create those empty directory to fake it)
+
+
+then 
+"gem install capybara-webkit" 
+should work.
 
 ### Other Linux distributions
 
