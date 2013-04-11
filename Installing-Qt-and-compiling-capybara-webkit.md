@@ -10,6 +10,8 @@ Go to the [QT Downloads Page](http://qt-project.org/downloads) and download _Qt 
 
 Open the `dmg` files and install.
 
+Note: if using the official packages and the Xcode compiler, ensure that the command line tools are installed as well. Otherwise compiling will result in precompiled header errors, and the QT_VERSION_CHECK macro will not be found.
+
 #### Homebrew
 Install Qt via [homebrew](http://mxcl.github.com/homebrew/). Grab latest Qt Formula (newer than this commit: https://github.com/mxcl/homebrew/commit/2547ffd)
 Regular procedure is, first update the formulas, then try installing the built binary with:
