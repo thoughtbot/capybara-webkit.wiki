@@ -97,7 +97,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 ### CentOS 6.2
 
-    rpm -i http://dl.atrpms.net/el6-x86_64/atrpms/stable/atrpms-repo-6-5.el6.x86_64.rpm
+    rpm -i http://dl.atrpms.net/el6-x86_64/atrpms/stable/atrpms-repo-6-6.el6.x86_64.rpm 
     yum install --enablerepo=atrpms-testing qt47-webkit-devel
     export QMAKE=/usr/bin/qmake-qt47
 
