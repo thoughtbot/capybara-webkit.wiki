@@ -105,6 +105,46 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     You cannot use qt47, it will conflict with the qt version that comes with 6.3. To be able to compile I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
 
+### CentOS 6.4
+
+```
+# Place this file in your /etc/yum.repos.d/ directory
+
+[epel-qt48]
+name=Software Collection for Qt 4.8
+baseurl=http://repos.fedorapeople.org/repos/sic/qt48/epel-$releasever/$basearch/
+enabled=1
+skip_if_unavailable=1
+gpgcheck=0
+
+[epel-qt48-source]
+name=Software Collection for Qt 4.8 - Source
+baseurl=http://repos.fedorapeople.org/repos/sic/qt48/epel-$releasever/SRPMS
+enabled=0
+skip_if_unavailable=1
+gpgcheck=0
+```
+
+```
+yum install qt48-qt-webkit-devel
+```
+
+```
+ln -s /opt/rh/qt48/root/usr/include/QtCore/qconfig-64.h  /opt/rh/qt48/root/usr/include/QtCore/qconfig-x86_64.h
+```
+
+```
+source /opt/rh/qt48/enable
+```
+
+```
+export PATH=/opt/rh/qt48/root/usr/lib64/qt4/bin/${PATH:+:${PATH}}
+```
+
+```
+gem install capybara-webkit -v "1.0.0"
+```
+
 ### CentOS 5.8 (and possibly below)
 
     vim /etc/yum.repos.d/atrpms-testing.repo
