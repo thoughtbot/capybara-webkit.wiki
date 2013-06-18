@@ -59,10 +59,6 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
     sudo apt-get install libqtwebkit-dev
 
-Perhaps [libqtwebkit-dev](http://packages.debian.org/wheezy/libqtwebkit-dev) is not really needed, but just [libqt4-dev](http://packages.debian.org/wheezy/libqt4-dev)? In that case:
-
-    sudo apt-get install libqt4-dev
-
 ### Ubuntu 10.04 LTS
 
     sudo apt-get install libqt4-dev
