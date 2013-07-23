@@ -87,7 +87,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 ### Gentoo Linux
 
-    emerge x11-libs/qt-webkit
+    emerge dev-qt/qtwebkit
 
 ### Arch Linux
 
