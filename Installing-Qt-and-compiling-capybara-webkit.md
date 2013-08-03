@@ -110,7 +110,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 ### CentOS 6.4
 
 ```
-# Place this file in your /etc/yum.repos.d/ directory
+# Place this in a file in your /etc/yum.repos.d/ directory with a .repo extension
 
 [epel-qt48]
 name=Software Collection for Qt 4.8
