@@ -184,10 +184,6 @@ then
 "gem install capybara-webkit" 
 should work.
 
-### Other Linux distributions
-
-[Download this package](http://qt.nokia.com/downloads/linux-x11-cpp).
-
 ### FreeBSD
 
 Install the webkit library port from /usr/ports/www/qt4-webkit.
