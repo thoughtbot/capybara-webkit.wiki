@@ -17,11 +17,11 @@ Install Qt via [homebrew](http://mxcl.github.com/homebrew/). Grab latest Qt Form
 Regular procedure is, first update the formulas, then try installing the built binary with:
 
     brew update
-    brew install qt
+    brew install qt5
 
 If that doesn't work, try building it from source (which can take more than an hour):
 
-    brew install qt --build-from-source
+    brew install qt5 --build-from-source
 
 Mountain Lion doesn't include X11, you need to install it from http://xquartz.macosforge.org/landing/
 
