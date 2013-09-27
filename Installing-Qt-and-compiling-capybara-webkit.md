@@ -107,6 +107,26 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     You cannot use qt47, it will conflict with the qt version that comes with 6.3. To be able to compile I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
 
+CentOS 6.3 + qt 4.8.5 + Ruby 2.0.0-p247 +capybara-webkit 1.0.0 
+
+You need qt 4.8.x at least with Ruby 2.0.x (Might be wrong, can't remember where I got it from).
+
+After doing yum install [necessary_package], (qt48 is not available here so you have to compile.)
+
+    wget http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-everywhere-opensource-src-4.8.5.tar.gz
+    tar xzvf qt-everywhere-opensource-src-4.8.5.tar.gz
+    cd qt-everywhere-opensource-src-4.8.5.tar.gz
+    ./configure --embedded
+    gmake (caution:this will take a long time, if there's any error and you need to reconfigure, you can use 'gmake confclean')
+    gmake install
+    
+
+Qt 4.8.5 installed. Now `gem install capybara-webkit` should work. If it comes with `Command 'qmake -spec linux-g++' not available` that means capybara-webkit is looking for qmake at `usr/bin/qmake`, whereas the path of qmake is `/usr/local/Trolltech/QtEmbedded-4.8.5/bin/qmake`
+
+Using $PATH, symlink or update alternative should help capybara-webkit to find qmake. This [link](http://jpnurmi.kapsi.fi/blog/2008/03/16/how-to-switch-qt-version-in-ubuntu) shows how one can use update alternative.
+    
+    
+
 ### CentOS 6.4
 
 ```
