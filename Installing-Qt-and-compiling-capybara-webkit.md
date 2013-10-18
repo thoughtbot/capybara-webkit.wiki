@@ -63,6 +63,8 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
     sudo apt-get install libqt4-dev
 
+Note that the version of Qt distributed with Ubuntu 10.04 is not compatible with capybara-webkit >= 0.14.
+
 ### Debian oldstable (squeeze)
 
 Debian squeeze only has qt 4.6. Either you need to:
