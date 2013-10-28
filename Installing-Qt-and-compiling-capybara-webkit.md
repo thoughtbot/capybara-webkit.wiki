@@ -113,7 +113,7 @@ CentOS 6.3 + qt 4.8.5 + Ruby 2.0.0-p247 +capybara-webkit 1.0.0
 
 You need qt 4.8.x at least with Ruby 2.0.x (Might be wrong, can't remember where I got it from).
 
-After doing yum install [necessary_package], (qt48 is not available here so you have to compile.)
+After doing yum install [necessary_package], (qt48 is not available here so you have to compile.Word of caution: It takes around 6+ hours, please see this [comment] (https://github.com/thoughtbot/capybara-webkit/issues/528#issuecomment-26457742).)
 
     wget http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-everywhere-opensource-src-4.8.5.tar.gz
     tar xzvf qt-everywhere-opensource-src-4.8.5.tar.gz
