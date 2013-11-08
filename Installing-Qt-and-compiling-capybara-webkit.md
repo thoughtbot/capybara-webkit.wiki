@@ -3,6 +3,10 @@ development toolkit. You'll need to download the Qt libraries to build and insta
 
 If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against Qt3. Either uninstall Qt3, or make sure that the `qmake` in your `PATH` links to Qt4.
 
+### OS X Mavericks 10.9
+#### Homebrew
+Follow [this github issue](https://github.com/mxcl/homebrew/pull/23793) for the latest working formula for Qt, until official support is available 
+
 ### OS X Mountain Lion 10.8
 
 #### QT Official Distribution
