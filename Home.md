@@ -1,3 +1,11 @@
-capybara-webkit depends on QT. You may need to [install it](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit).
+## Reporting issues
 
-If you think you're running into a crash, please [follow these instructions](https://github.com/thoughtbot/capybara-webkit/wiki/Reporting-Crashes) before creating an issue.
+Please [follow these instructions](https://github.com/thoughtbot/capybara-webkit/wiki/Reporting-Crashes) before creating an issue.
+
+## Troubleshooting
+
+### Ensure dependencies are installed
+
+Capybara-webkit [depends on QT](https://github.com/thoughtbot/capybara-webkit/wiki/Installing-Qt-and-compiling-capybara-webkit)
+
+It also depends on libpng. With homebrew on Mac OS X, install it with `brew install libpng`.
