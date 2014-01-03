@@ -1,6 +1,6 @@
 ## Reporting issues
 
-Please [follow these instructions](https://github.com/thoughtbot/capybara-webkit/wiki/Reporting-Crashes) before creating an issue.
+Please [follow these instructions](https://github.com/thoughtbot/capybara-webkit/wiki/Reporting-Crashes) before creating an issue if you think the problem is caused by capybara-webkit crashing.
 
 ## Troubleshooting
 
