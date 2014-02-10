@@ -46,6 +46,11 @@ Install Qt via [macports](http://www.macports.org/).
 
 It took over three hours on i5 2.3 GHz with 8GB RAM, because it's compiling the Qt libraries.
 
+As 10-Feb-2014, Macports (2.1.1) has temporarily replaced `qt4-mac-devel` with `qt4-mac`.  Compilation was only ~5m on MacOS 10.8.5, Core 2 Duo 2.4 GHz (~2009) and 4GB RAM; not sure what the above contributor was experiencing.
+
+    sudo port install qt4-mac # => qt4-mac-4.8.5_1, compiling in ~5m
+
+
 ### OS X < 10.7
 
 The 4.8.0 release was bundled for OS X Lion only (see: https://bugreports.qt.nokia.com/browse/QTBUG-23157). Using the 4.8.0 release will result in errors like:
