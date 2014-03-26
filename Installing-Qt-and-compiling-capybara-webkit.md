@@ -20,13 +20,13 @@ Install Qt via [homebrew](http://mxcl.github.com/homebrew/). Grab latest Qt Form
 Regular procedure is, first update the formulas, then try installing the built binary with:
 
     brew update
-    brew install qt4
+    brew install qt
 
 If that doesn't work, try building it from source (which can take more than an hour):
 
-    brew install qt4 --build-from-source
+    brew install qt --build-from-source
 
-Mountain Lion doesn't include X11, you need to install it from http://xquartz.macosforge.org/landing/
+Mountain Lion and newer version of OS X doesn't include X11, so you need to install it from http://xquartz.macosforge.org/landing/
 
 ### OS X Lion 10.7
 #### Homebrew
