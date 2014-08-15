@@ -26,7 +26,7 @@ If that doesn't work, try building it from source (which can take more than an h
 
     brew install qt --build-from-source
 
-Mountain Lion and newer versions of OS X don't include X11, so it needs to be installed it from http://xquartz.macosforge.org/landing/
+Mountain Lion and newer versions of OS X don't include X11, so it needs to be installed from http://xquartz.macosforge.org/landing/
 
 ### OS X Lion 10.7
 #### Homebrew
