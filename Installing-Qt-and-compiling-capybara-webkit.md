@@ -179,6 +179,69 @@ export PATH=/opt/rh/qt48/root/usr/lib64/qt4/bin/${PATH:+:${PATH}}
 gem install capybara-webkit -v "1.0.0"
 ```
 
+### CentOS 6.5
+If having trouble when you try to bundle capybara - Need Qt 4.8.0+ to work with Ruby 2.x
+e.g.
+
+```
+bundle
+{--SNIP--}
+ 
+Using xpath 2.0.0
+Using capybara 2.4.1
+ 
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+ 
+    /home/username/.rvm/rubies/ruby-2.1.2/bin/ruby extconf.rb 
+cd src/ && /usr/bin/qmake-qt4 /home/username/.rvm/gems/ruby-2.1.2/gems/capybara-webkit-1.1.0/src/webkit_server.pro -spec /usr/lib/qt4/mkspecs/linux-g++ -unix -o Makefile.webkit_server
+Project ERROR: At least Qt 4.8.0 is required to run capybara-webkit.
+make: *** [sub-src-webkit_server-pro-qmake_all] Error 2
+Command 'make qmake' failed
+``` 
+ 
+TO FIX:
+ 
+Build QT 4.8.x from source (as no packages available):
+
+```
+cd ~/Downloads
+wget http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-everywhere-opensource-src-4.8.6.tar.gz 
+```
+
+Note: The version changes from time to time, so you may need to adjust like I had to change from 4.8.5 to 4.8.6. 
+
+``` 
+tar xzvf qt-everywhere-opensource-src-4.8.6.tar.gz
+cd qt-everywhere-opensource-src-4.8.6.tar.gz
+./configure
+
+Which edition of Qt do you want to use ?
+ 
+Type 'c' if you want to use the Commercial Edition.
+Type 'o' if you want to use the Open Source Edition.
+ 
+o
+{--SNIP--}
+Qt is now configured for building. Just run 'gmake'.
+Once everything is built, you must run 'gmake install'.
+Qt will be installed into /usr/local/Trolltech/Qt-4.8.6
+ 
+To reconfigure, run 'gmake confclean' and 'configure'.
+``` 
+ 
+NOTE:
+Running gmake takes a bit, so be prepared.  Go get some coffee :)
+ 
+Then run:
+```
+sudo gmake install
+```
+ 
+Lastly:
+```
+sudo ln -s /usr/local/Trolltech/Qt-4.8.6/bin/qmake /usr/bin/qmake
+```
+
 ### CentOS 5.8 (and possibly below)
 
     vim /etc/yum.repos.d/atrpms-testing.repo
