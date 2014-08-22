@@ -231,6 +231,9 @@ To reconfigure, run 'gmake confclean' and 'configure'.
  
 NOTE:
 Running gmake takes a bit, so be prepared.  Go get some coffee :)
+```
+gmake
+```
  
 Then run:
 ```
