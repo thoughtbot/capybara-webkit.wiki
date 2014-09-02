@@ -212,7 +212,7 @@ Note: The version changes from time to time, so you may need to adjust like I ha
 
 ``` 
 tar xzvf qt-everywhere-opensource-src-4.8.6.tar.gz
-cd qt-everywhere-opensource-src-4.8.6.tar.gz
+cd qt-everywhere-opensource-src-4.8.6
 ./configure
 
 Which edition of Qt do you want to use ?
