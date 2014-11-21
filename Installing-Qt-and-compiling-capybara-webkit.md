@@ -65,9 +65,7 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
 ### Debian testing, unstable, stable (wheezy) / Ubuntu
 
-    sudo apt-get install libqtwebkit-dev
-
-    before that if you haven't response for ´which qmake´, you must create a symbolic link for qmake-qt4 like ´ln -s qmake-qt4 qmake´
+    sudo apt-get install libqtwebkit-dev libqt5webkit5-dev
 
 ### Ubuntu 10.04 LTS
 
