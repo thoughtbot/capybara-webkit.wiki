@@ -65,7 +65,7 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
 ### Debian testing, unstable, stable (wheezy) / Ubuntu
 
-    sudo apt-get install libqtwebkit-dev libqt5webkit5-dev
+    sudo apt-get install qt5-default libqt5webkit5-dev
 
 ### Ubuntu 10.04 LTS
 
