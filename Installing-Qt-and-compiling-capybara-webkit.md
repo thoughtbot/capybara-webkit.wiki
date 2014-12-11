@@ -9,7 +9,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 ### OS X Mavericks 10.9 and Mountain Lion 10.8
 
 #### QT Official Distribution
-Go to the [QT Downloads Page](http://qt-project.org/downloads) and download _Qt libraries 4.8.6 for Mac (185 MB)_ and _debug libraries (480 MB)_
+Go to the QT website ([general downloads site](http://qt-project.org/downloads), [http://download.qt-project.org/archive/qt/4.8/4.8.6/](4.8 installers)) and download _Qt libraries 4.8.6 for Mac (185 MB)_ and _debug libraries (480 MB)_.
 
 Open the `dmg` files and install.
 
