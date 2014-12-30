@@ -196,10 +196,41 @@ Project ERROR: At least Qt 4.8.0 is required to run capybara-webkit.
 make: *** [sub-src-webkit_server-pro-qmake_all] Error 2
 Command 'make qmake' failed
 ``` 
+
+or
+
+```bash
+$ bundle install
+
+...
+stable.h:23:23: error: QWebElement: No such file or directory
+stable.h:24:24: error: QWebSettings: No such file or directory
+stable.h:34:20: error: QtWebKit: No such file or directory
+make[1]: *** [build/webkit_server.gch/c++] Error 1
+make[1]: Leaving directory `/home/vagrant/.rbenv/versions/2.1.0/lib/ruby/gems/2.1.0/gems/capybara-webkit-1.3.1/src'
+make: *** [sub-src-webkit_server-pro-make_default-ordered] Error 2
+
+make failed, exit code 2
+
+Gem files will remain installed in /home/vagrant/.rbenv/versions/2.1.0/lib/ruby/gems/2.1.0/gems/capybara-webkit-1.3.1 for inspection.
+Results logged to /home/vagrant/.rbenv/versions/2.1.0/lib/ruby/gems/2.1.0/extensions/x86_64-linux/2.1.0-static/capybara-webkit-1.3.1/gem_make.out
+An error occurred while installing capybara-webkit (1.3.1), and Bundler cannot continue.
+Make sure that `gem install capybara-webkit -v '1.3.1'` succeeds before bundling.
+```
  
 TO FIX:
  
 Build QT 4.8.x from source (as no packages available):
+
+First, install dependencies of Qt if you don't install yet.
+
+```
+sudo yum install libxcb libxcb-devel xcb-util xcb-util-devel
+sudo yum install flex bison gperf libicu-devel libxslt-devel ruby
+sudo yum install libXrender-devel
+```
+
+Next, download a Qt source tarball.
 
 ```
 cd ~/Downloads
@@ -211,7 +242,7 @@ Note: The version changes from time to time, so you may need to adjust like I ha
 ``` 
 tar xzvf qt-everywhere-opensource-src-4.8.6.tar.gz
 cd qt-everywhere-opensource-src-4.8.6
-./configure
+./configure -opensource -nomake examples -nomake tests
 
 Which edition of Qt do you want to use ?
  
@@ -229,8 +260,9 @@ To reconfigure, run 'gmake confclean' and 'configure'.
  
 NOTE:
 Running gmake takes a bit, so be prepared.  Go get some coffee :)
+Providing `-j` option makes your build faster. See `man make` for more details.
 ```
-gmake
+sudo gmake
 ```
  
 Then run:
