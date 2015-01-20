@@ -16,7 +16,7 @@ Open the `dmg` files and install.
 Note: if using the official packages and the Xcode compiler, ensure that the command line tools are installed as well. Otherwise compiling will result in precompiled header errors, and the QT_VERSION_CHECK macro will not be found.
 
 #### Homebrew
-Install Qt via [homebrew](http://mxcl.github.com/homebrew/). Grab latest Qt Formula (newer than this commit: https://github.com/mxcl/homebrew/commit/2547ffd)
+Install Qt via [homebrew](http://brew.sh/). Grab latest Qt Formula (newer than this commit: https://github.com/mxcl/homebrew/commit/2547ffd)
 Regular procedure is, first update the formulas, then try installing the built binary with:
 
     brew update
@@ -30,7 +30,7 @@ Mountain Lion and newer versions of OS X don't include X11, so it needs to be in
 
 ### OS X Lion 10.7
 #### Homebrew
-Install Qt via [homebrew](http://mxcl.github.com/homebrew/). First update the formulas, then try installing the built binary with:
+Install Qt via [homebrew](http://brew.sh/). First update the formulas, then try installing the built binary with:
 
     brew update
     brew install qt
