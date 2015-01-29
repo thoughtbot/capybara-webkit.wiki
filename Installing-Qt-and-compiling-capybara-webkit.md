@@ -320,7 +320,7 @@ Install the webkit library port from /usr/ports/www/qt4-webkit.
 
 You need a working Ruby installation that behaves well with a proper mingw32 compilation toolchain. 
 
-Download the latest Ruby version and DevKit from [here](http://rubyinstaller.org/downloads), the compilation toolchain you need is Qt libraries v4.8.5 for Windows or higher, from [here](http://qt-project.org/downloads). You'll also need a code editor or IDE (eg, [here](http://rubyonrails.org/ecosystem)).
+Download the latest Ruby version and DevKit from [here](http://rubyinstaller.org/downloads), the compilation toolchain you need is Qt libraries v4.8.5 for Windows or higher, from [here](http://sourceforge.net/projects/qtx64/files/qt-x64/). You'll also need a code editor or IDE (eg, [here](http://rubyonrails.org/ecosystem)).
 
 Avoid installing in directory paths that have directory names with 'white space'.  eg, C:\Ruby193 is good, whereas avoid C:\Program Files\Ruby193 because it has a 'whitespace' between _Program_ and _Files_.
 
@@ -334,6 +334,8 @@ eg, C:\Ruby193  and  C:\DevKit
 2) Install Qt libraries v4.8.x for Windows , 
 
 eg C:\Qt\4.8.5
+
+It is essential that you install the Qt libraries with MinGW support, and not the ones who use `nmake` (provided by Visual Studio). In order to ensure that you've downloaded the correct version make sure `mingw` is part of the name of your downloaded binary.
 
 3) Run the DevKit installation scripts following the very clear directions for this step available [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit)
 
