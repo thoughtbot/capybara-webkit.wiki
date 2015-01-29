@@ -117,7 +117,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 You cannot use the QT 4.7 that comes with CentOS 6.3.
 
-There is a QT 4.8 RPM available that appears to work on 6.3, 6.4 and 6.5. If the binary doesn't work, there are alternative instructions on how to build manually. As stated in that section, PLEASE benefit the community and publish an RPM to save others 6+ hours if you end up having to build QT manually.
+There is a QT 4.8 RPM available that appears to work on 6.3, 6.4 and 6.5. If the binary doesn't work, alternative instructions on how to build manually are posted below the binary instructions. As stated in that section, PLEASE benefit the community and publish an RPM to save others 6+ hours if you end up having to build QT manually.
 
 #### Binary Installation
 ```
