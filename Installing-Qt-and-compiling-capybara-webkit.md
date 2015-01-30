@@ -215,14 +215,14 @@ Then run:
 sudo gmake install
 ```
  
-Lastly:
+Using $PATH, symlink or update alternative should help capybara-webkit to find qmake. This [link](http://jpnurmi.kapsi.fi/blog/2008/03/16/how-to-switch-qt-version-in-ubuntu) shows how one can use update alternative.
+
+If you want the symlink that I used:
 ```
-sudo ln -s /usr/local/Trolltech/Qt-4.8.6/bin/qmake /usr/bin/qmake
+sudo ln -s /opt/rh/qt48/root/usr/lib64/qt4/bin/qmake /usr/bin/qmake
 ```
 
-Qt 4.8.5 installed. Now `gem install capybara-webkit` should work. If it comes with `Command 'qmake -spec linux-g++' not available` that means capybara-webkit is looking for qmake at `usr/bin/qmake`, whereas the path of qmake is `/usr/local/Trolltech/QtEmbedded-4.8.5/bin/qmake`
 
-Using $PATH, symlink or update alternative should help capybara-webkit to find qmake. This [link](http://jpnurmi.kapsi.fi/blog/2008/03/16/how-to-switch-qt-version-in-ubuntu) shows how one can use update alternative.    
 
 ### CentOS 5.8 (and possibly below)
 
