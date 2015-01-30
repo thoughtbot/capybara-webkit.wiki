@@ -107,6 +107,11 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     sudo zypper in libqt4-devel libQtWebKit-devel
 
+### CentOS 7
+
+    yum install qt-webkit-devel
+    ln -s /usr/lib64/qt4/bin/qmake /usr/bin/qmake # or some other method to get qmake in your path like `export QMAKE`
+
 ### CentOS 6.2
 
     rpm -i http://dl.atrpms.net/el6-x86_64/atrpms/stable/atrpms-repo-6-6.el6.x86_64.rpm 
