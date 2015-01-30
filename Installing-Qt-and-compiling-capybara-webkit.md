@@ -113,13 +113,32 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
     yum install --enablerepo=atrpms-testing qt47-webkit-devel
     export QMAKE=/usr/bin/qmake-qt47
 
-### CentOS 6.3+
+### CentOS 6.3
 
-You cannot use the QT 4.7 that comes with CentOS 6.3.
+    You cannot use qt47, it will conflict with the qt version that comes with 6.3. To be able to compile I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
 
-There is a QT 4.8 RPM available that appears to work on 6.3, 6.4 and 6.5. If the binary doesn't work, alternative instructions on how to build manually are posted below the binary instructions. As stated in that section, PLEASE benefit the community and publish an RPM to save others 6+ hours if you end up having to build QT manually.
+CentOS 6.3 + qt 4.8.5 + Ruby 2.0.0-p247 +capybara-webkit 1.0.0 
 
-#### Binary Installation
+You need qt 4.8.x at least with Ruby 2.0.x (Might be wrong, can't remember where I got it from).
+
+After doing yum install [necessary_package], (qt48 is not available here so you have to compile.Word of caution: It takes around 6+ hours, please see this [comment] (https://github.com/thoughtbot/capybara-webkit/issues/528#issuecomment-26457742).)
+
+    wget http://download.qt-project.org/official_releases/qt/4.8/4.8.5/qt-everywhere-opensource-src-4.8.5.tar.gz
+    tar xzvf qt-everywhere-opensource-src-4.8.5.tar.gz
+    cd qt-everywhere-opensource-src-4.8.5.tar.gz
+    ./configure --embedded
+    gmake (caution:this will take a long time, if there's any error and you need to reconfigure, you can use 'gmake confclean')
+    gmake install
+    
+
+Qt 4.8.5 installed. Now `gem install capybara-webkit` should work. If it comes with `Command 'qmake -spec linux-g++' not available` that means capybara-webkit is looking for qmake at `usr/bin/qmake`, whereas the path of qmake is `/usr/local/Trolltech/QtEmbedded-4.8.5/bin/qmake`
+
+Using $PATH, symlink or update alternative should help capybara-webkit to find qmake. This [link](http://jpnurmi.kapsi.fi/blog/2008/03/16/how-to-switch-qt-version-in-ubuntu) shows how one can use update alternative.
+    
+    
+
+### CentOS 6.4
+
 ```
 # Place this in a file in your /etc/yum.repos.d/ directory with a .repo extension
 
@@ -158,13 +177,52 @@ export PATH=/opt/rh/qt48/root/usr/lib64/qt4/bin/${PATH:+:${PATH}}
 gem install capybara-webkit -v "1.0.0"
 ```
 
-#### Manual Installation
+### CentOS 6.5
+If having trouble when you try to bundle capybara - Need Qt 4.8.0+ to work with Ruby 2.x
+e.g.
 
-Skip this if the binary succeeded, obviously. Also, please package up using FPM (or whatever tool you want) to help the community not have to go through this process and publish the RPM location here.
-
-See the FPM wiki for how to use it to easily package this up as an RPM https://github.com/jordansissel/fpm/wiki/PackageMakeInstall
+```
+bundle
+{--SNIP--}
  
-To build QT 4.8.x from source, first, install dependencies of Qt if you don't install yet.
+Using xpath 2.0.0
+Using capybara 2.4.1
+ 
+Gem::Ext::BuildError: ERROR: Failed to build gem native extension.
+ 
+    /home/username/.rvm/rubies/ruby-2.1.2/bin/ruby extconf.rb 
+cd src/ && /usr/bin/qmake-qt4 /home/username/.rvm/gems/ruby-2.1.2/gems/capybara-webkit-1.1.0/src/webkit_server.pro -spec /usr/lib/qt4/mkspecs/linux-g++ -unix -o Makefile.webkit_server
+Project ERROR: At least Qt 4.8.0 is required to run capybara-webkit.
+make: *** [sub-src-webkit_server-pro-qmake_all] Error 2
+Command 'make qmake' failed
+``` 
+
+or
+
+```bash
+$ bundle install
+
+...
+stable.h:23:23: error: QWebElement: No such file or directory
+stable.h:24:24: error: QWebSettings: No such file or directory
+stable.h:34:20: error: QtWebKit: No such file or directory
+make[1]: *** [build/webkit_server.gch/c++] Error 1
+make[1]: Leaving directory `/home/vagrant/.rbenv/versions/2.1.0/lib/ruby/gems/2.1.0/gems/capybara-webkit-1.3.1/src'
+make: *** [sub-src-webkit_server-pro-make_default-ordered] Error 2
+
+make failed, exit code 2
+
+Gem files will remain installed in /home/vagrant/.rbenv/versions/2.1.0/lib/ruby/gems/2.1.0/gems/capybara-webkit-1.3.1 for inspection.
+Results logged to /home/vagrant/.rbenv/versions/2.1.0/lib/ruby/gems/2.1.0/extensions/x86_64-linux/2.1.0-static/capybara-webkit-1.3.1/gem_make.out
+An error occurred while installing capybara-webkit (1.3.1), and Bundler cannot continue.
+Make sure that `gem install capybara-webkit -v '1.3.1'` succeeds before bundling.
+```
+ 
+TO FIX:
+ 
+Build QT 4.8.x from source (as no packages available):
+
+First, install dependencies of Qt if you don't install yet.
 
 ```
 sudo yum install libxcb libxcb-devel xcb-util xcb-util-devel
@@ -181,9 +239,6 @@ wget http://download.qt-project.org/official_releases/qt/4.8/4.8.6/qt-everywhere
 
 Note: The version changes from time to time, so you may need to adjust like I had to change from 4.8.5 to 4.8.6. 
 
-To be able to compile on CentOS 6.3 I had to add /usr/lib64/qt4/bin/ to my $PATH variable.
-
-Next, extract and configure:
 ``` 
 tar xzvf qt-everywhere-opensource-src-4.8.6.tar.gz
 cd qt-everywhere-opensource-src-4.8.6
@@ -205,7 +260,7 @@ To reconfigure, run 'gmake confclean' and 'configure'.
  
 NOTE:
 Running gmake takes a bit, so be prepared.  Go get some coffee :)
-Providing `-j` option makes your build faster by letting you use more cores. If you don't pass in an integer, it will likely destroy your machine, just FYI. See `man make` for more details.
+Providing `-j` option makes your build faster. See `man make` for more details.
 ```
 sudo gmake
 ```
@@ -215,14 +270,10 @@ Then run:
 sudo gmake install
 ```
  
-Using $PATH, symlink or update alternative should help capybara-webkit to find qmake. This [link](http://jpnurmi.kapsi.fi/blog/2008/03/16/how-to-switch-qt-version-in-ubuntu) shows how one can use update alternative.
-
-If you want the symlink that I used:
+Lastly:
 ```
-sudo ln -s /opt/rh/qt48/root/usr/lib64/qt4/bin/qmake /usr/bin/qmake
+sudo ln -s /usr/local/Trolltech/Qt-4.8.6/bin/qmake /usr/bin/qmake
 ```
-
-
 
 ### CentOS 5.8 (and possibly below)
 
