@@ -109,7 +109,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 ### CentOS 7
 
-    yum install qt-webkit-devel
+    yum install qtwebkit-devel # will work with the dash in between qt and webkit, but not if you are using chef
     ln -s /usr/lib64/qt4/bin/qmake /usr/bin/qmake # or some other method to get qmake in your path like `export QMAKE`
 
 ### CentOS 6.2
