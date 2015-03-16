@@ -63,7 +63,7 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
 **An updated homebrew formula for qt will now install a snow-leopard compatible 4.8.1 release.  'brew install qt' now works on OS X 10.6**
 
-### Debian testing, unstable, stable (wheezy) / Ubuntu
+### Debian testing, unstable, stable (wheezy) / Ubuntu 14.04 LTS
 
     sudo apt-get install qt5-default libqt5webkit5-dev
 
