@@ -28,6 +28,23 @@ If that doesn't work, try building it from source (which can take more than an h
 
 Mountain Lion and newer versions of OS X don't include X11, so it needs to be installed from http://xquartz.macosforge.org/landing/
 
+#### Video playback (mp4) on OSX requires Qt 5
+
+capybara-webkit does work with mp4 videos on OSX 10.9 Mavericks, but not with Qt 4.8.6, only with Qt 5 (due to the updated Webkit implementation that ships with Qt 5). See [this blog post](http://magnemg.tumblr.com/post/113251336220/how-to-solve-a-capybara-webkit-and-video-js), if interested in the details. Please note that some users have experienced hangs with Qt 5, while others have not. It might depend on your use case. 
+
+Qt 5 sadly requires the full Xcode to be installed (> 5 GB), as opposed to previous versions of Qt which didn't. NB: We warn against using tools that try to avoid installing the full Xcode by overwriting system files in /usr/bin, since that has caused problems for other users, forcing them to reinstall OSX.
+
+When installing Qt 5, Qt 4.x should be uninstalled, to prevent interference.
+You can download the official Qt 5 dmg and install it that way, as previously explained. Once installed via the package, one simply needs to set the QMAKE environment variable and bundle.
+Or you can upgrade with Homebrew, in the following way:
+
+    brew uninstall qt
+    brew install qt5
+    ln -s /usr/local/Cellar/qt5/5.4.1/bin/qmake /usr/local/bin/qmake
+
+The last line is to symlink qmake, so that `qmake -v` will run and report: `QMake version 3.0
+Using Qt version 5.4.1 in /usr/local/Cellar/qt5/5.4.1/lib`. Your Qt 5 version might be more recent than 5.4.1. Also run `brew doctor` afterwards, to make sure everything is fine.
+
 ### OS X Lion 10.7
 #### Homebrew
 Install Qt via [homebrew](http://brew.sh/). First update the formulas, then try installing the built binary with:
