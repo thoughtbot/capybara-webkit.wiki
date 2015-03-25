@@ -120,6 +120,10 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     pacman -S qt qtwebkit
 
+You will need to specify qt4's qmake by exporting the QMAKE environment variable
+
+    export QMAKE=/usr/lib/qt4/bin/qmake
+
 ### openSUSE 11.4
 
     sudo zypper in libqt4-devel libQtWebKit-devel
