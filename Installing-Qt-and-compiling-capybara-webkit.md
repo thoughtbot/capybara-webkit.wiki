@@ -203,7 +203,7 @@ export PATH=/opt/rh/qt48/root/usr/lib64/qt4/bin/${PATH:+:${PATH}}
 gem install capybara-webkit -v "1.0.0"
 ```
 
-### CentOS 6.5
+### CentOS 6.5/6.6
 If having trouble when you try to bundle capybara - Need Qt 4.8.0+ to work with Ruby 2.x
 e.g.
 
@@ -287,6 +287,11 @@ To reconfigure, run 'gmake confclean' and 'configure'.
 NOTE:
 Running gmake takes a bit, so be prepared.  Go get some coffee :)
 Providing `-j` option makes your build faster. See `man make` for more details.
+
+In CentOS 6.6, 'gmake' raise error for missing library gstreamer-app-0.10,
+so make sure run 'yum install 'pkgconfig(gstreamer-app-0.10)' to install it,
+before the long running 'gmake'. (it takes me almost 2 hours)
+
 ```
 sudo gmake
 ```
