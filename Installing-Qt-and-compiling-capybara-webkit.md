@@ -289,8 +289,8 @@ Running gmake takes a bit, so be prepared.  Go get some coffee :)
 Providing `-j` option makes your build faster. See `man make` for more details.
 
 In CentOS 6.6, 'gmake' raise error for missing library gstreamer-app-0.10,
-so make sure run 'yum install 'pkgconfig(gstreamer-app-0.10)' to install it,
-before the long running 'gmake'. (it takes me almost 2 hours)
+so make sure run `yum install 'pkgconfig(gstreamer-app-0.10)'` to install it,
+before the long running `gmake`. (it takes me almost 2 hours)
 
 ```
 sudo gmake
