@@ -133,6 +133,8 @@ You will need to specify qt4's qmake by exporting the QMAKE environment variable
     yum install qtwebkit-devel # will work with the dash in between qt and webkit, but not if you are using chef
     ln -s /usr/lib64/qt4/bin/qmake /usr/bin/qmake # or some other method to get qmake in your path like `export QMAKE`
 
+You may need to install EPEL 7 (http://download.fedoraproject.org/pub/epel/7/x86_64/repoview/epel-release.html) to have qtwebkit-devel available.
+
 ### CentOS 6.2
 
     rpm -i http://dl.atrpms.net/el6-x86_64/atrpms/stable/atrpms-repo-6-6.el6.x86_64.rpm 
