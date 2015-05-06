@@ -84,7 +84,7 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
     sudo apt-get install qt5-default libqt5webkit5-dev
 
-    If you're on a fresh install of Ubuntu 14.04 you'll also need:
+If you're on a fresh install of Ubuntu 14.04 you'll also need:
 
     sudo apt-get install g++.
 
