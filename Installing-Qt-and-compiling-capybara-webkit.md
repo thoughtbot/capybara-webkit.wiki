@@ -22,7 +22,7 @@ Regular procedure is, first update the formulas, then try installing the built b
     brew update
     brew install qt
 
-If that doesn't work, try building it from source (which can take more than an hour):
+If linking fails, ensure `/usr/local/Frameworks` exists and that you can write to it, and run `brew link qt`. If installation fails for some other reason, try building it from source (which can take more than an hour):
 
     brew install qt --build-from-source
 
