@@ -10,6 +10,16 @@ If you encounter one of these errors, please set your driver to to `:webkit_debu
 
     Capybara.javascript_driver = :webkit_debug
 
+## Versions
+
+If you're using Qt 4, your crash may be fixed by updating to Qt 5. The latest 4.x release was several years ago, and many bugs have been fixed since then. Please update to Qt 5 before reporting any issues to the capybara-webkit team.
+
+You can see which versions you're running by running the following in a Capybara session:
+
+``` ruby
+puts page.driver.version
+```
+
 ## Crash Log
 
 If you happen to be using a mac, your mac console may reveal interesting things if the problems that you are running into have caused thread crashes. You can access this on your mac within the /Applications/Utilities folder as the application "Console". Clear the console display and attempt to reproduce the problem. If your problem is causing threads to crash you should see a crash report within the "User Diagnostic Reports" section in the left hand nav bar after reproducing the problem.
