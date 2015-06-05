@@ -6,6 +6,10 @@ The following problems generally mean that `webkit_server` has crashed:
 * `WebkitInvalidResponseError with "Invalid command"`
 * `Errno::EADDRNOTAVAIL: Can't assign requested address`
 
+Please include a debug log and all versions in use when reporting a crash.
+
+## Debug Log
+
 If you encounter one of these errors, please set your driver to to `:webkit_debug` and attach all output from your test to the issue. Without this output, we can't do much to fix your issue.
 
     Capybara.javascript_driver = :webkit_debug
@@ -19,6 +23,8 @@ You can see which versions you're running by running the following in a Capybara
 ``` ruby
 puts page.driver.version
 ```
+
+Please include the relevant versions when reporting a crash.
 
 ## Crash Log
 
