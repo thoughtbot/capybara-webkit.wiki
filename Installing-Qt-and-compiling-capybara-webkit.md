@@ -6,6 +6,21 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     which qmake # to see where it links
     rm `which qmake` # IF it is linking to an old version 
 
+### OS X Yosemite
+#### Homebrew
+
+The Homebrew formula for qt5 is keg only which means binaries like `qmake` will not be symlinked into your 
+`/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
+
+To force Homebrew to symlink those binaries into your `/usr/local/bin` directory you can run: 
+
+    brew link --force qt5
+
+After running this command you should get the following output:
+
+    $ which qmake
+    /usr/local/bin/qmake
+
 ### OS X Mavericks 10.9 and Mountain Lion 10.8
 
 #### Qt Official Distribution
