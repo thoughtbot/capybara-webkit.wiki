@@ -47,7 +47,7 @@ Mountain Lion and newer versions of OS X don't include X11, so it needs to be in
 
 capybara-webkit does work with mp4 videos on OSX 10.9 Mavericks, but not with Qt 4.8.6, only with Qt 5 (due to the updated Webkit implementation that ships with Qt 5). See [this blog post](http://magnemg.tumblr.com/post/113251336220/how-to-solve-a-capybara-webkit-and-video-js), if interested in the details. Please note that some users have experienced hangs with Qt 5, while others have not. It might depend on your use case. 
 
-Qt 5 sadly requires the full Xcode to be installed (> 5 GB), as opposed to previous versions of Qt which didn't. NB: We warn against using tools that try to avoid installing the full Xcode by overwriting system files in /usr/bin, since that has caused problems for other users, forcing them to reinstall OSX.
+Qt 5 sadly [requires the full Xcode to be installed](https://wiki.qt.io/Qt_5.4.0_Known_Issues#QtWebEngine) (> 5 GB), as opposed to previous versions of Qt which didn't. NB: We warn against using tools that try to avoid installing the full Xcode by overwriting system files in /usr/bin, since that has caused problems for other users, forcing them to reinstall OSX.
 
 When installing Qt 5, Qt 4.x should be uninstalled, to prevent interference.
 You can download the official Qt 5 dmg and install it that way, as previously explained. Once installed via the package, one simply needs to set the QMAKE environment variable and bundle.
