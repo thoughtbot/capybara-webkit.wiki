@@ -6,7 +6,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     which qmake # to see where it links
     rm `which qmake` # IF it is linking to an old version 
 
-### OS X Yosemite 10.10
+### OS X El Capitan 10.11 and Yosemite 10.10
 #### Homebrew
 
 The Homebrew formula for qt5 is keg only which means binaries like `qmake` will not be symlinked into your 
