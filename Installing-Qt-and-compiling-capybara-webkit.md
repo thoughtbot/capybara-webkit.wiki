@@ -99,6 +99,17 @@ Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) r
 
     sudo apt-get install qt5-default libqt5webkit5-dev
 
+### Ubuntu 15.04 +
+fails to build against qt5, so instead use
+
+    apt-get install -y libqtwebkit-dev qt4-qmake
+    
+then
+    
+    export QMAKE=/usr/bin/qmake-qt4
+
+before your gem install
+
 ### Ubuntu 14.04 (trusty; vagrant ubuntu/trusty64)
 fails to build against qt5, so instead use
 
