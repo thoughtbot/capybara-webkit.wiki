@@ -123,7 +123,7 @@ If you're on a fresh install of Ubuntu 14.04 you'll also need:
 
     sudo apt-get install libqt4-dev
 
-Note that the version of Qt distributed with Ubuntu 10.04 is not compatible with capybara-webkit >= 0.14. But, you can compile Qt from source following this [instructions](http://qt-project.org/doc/qt-4.8/install-x11.html).
+Note that the version of Qt distributed with Ubuntu 10.04 is not compatible with capybara-webkit >= 0.14. But, you can compile Qt from source following these [instructions](http://qt-project.org/doc/qt-4.8/install-x11.html).
 
 ### Debian oldstable (squeeze)
 
