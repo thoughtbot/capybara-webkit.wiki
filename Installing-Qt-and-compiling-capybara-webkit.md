@@ -1,7 +1,7 @@
-capybara-webkit depends on a WebKit implementation from Qt (version >= 4.8), a cross-platform
-development toolkit. You'll need to download the Qt libraries to build and install the gem.
+capybara-webkit depends on a WebKit implementation from Qt, a cross-platform
+development toolkit. You'll need to download the Qt libraries to build and install the gem. You should install at least version 5.0, as the 4.8 series is now fairly old and contains a number of bugs that have since been fixed.
 
-If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against Qt3, or an earlier version of Qt4. Make sure that the `qmake` in your `PATH` links to Qt4.8.
+If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against an older version of Qt. Make sure that the `qmake` in your `PATH` links to the latest version of Qt you have installed.
 
     which qmake # to see where it links
     rm `which qmake` # IF it is linking to an old version 
@@ -24,7 +24,7 @@ After running this command you should get the following output:
 ### OS X Mavericks 10.9 and Mountain Lion 10.8
 
 #### Qt Official Distribution
-Go to the QT website ([general downloads site](http://qt-project.org/downloads), [4.8.6 installers](http://download.qt-project.org/archive/qt/4.8/4.8.6/)) and download _Qt libraries 4.8.6 for Mac (185 MB)_ and _debug libraries (480 MB)_.
+Go to the QT website ([general downloads site](http://qt-project.org/downloads)) and download the latest stable version of Qt.
 
 Open the `dmg` files and install.
 
@@ -74,66 +74,11 @@ If that doesn't work, try building it from source (which can take more than an h
 #### Macports
 Install Qt via [macports](http://www.macports.org/).
 
-    sudo port install qt4-mac-devel
+    sudo port install qt5-mac
 
-It took over three hours on i5 2.3 GHz with 8GB RAM, because it's compiling the Qt libraries.
-
-As 10-Feb-2014, Macports (2.1.1) has temporarily replaced `qt4-mac-devel` with `qt4-mac`.  Compilation was only ~5m on MacOS 10.8.5, Core 2 Duo 2.4 GHz (~2009) and 4GB RAM; not sure what the above contributor was experiencing.
-
-    sudo port install qt4-mac # => qt4-mac-4.8.5_1, compiling in ~5m
-
-
-### OS X < 10.7
-
-The 4.8.0 release was bundled for OS X Lion only (see: https://bugreports.qt.nokia.com/browse/QTBUG-23157). Using the 4.8.0 release will result in errors like:
-
-    dyld: Symbol not found: _kCFWebServicesProviderDefaultDisplayNameKey
-    Referenced from: /Library/Frameworks/QtWebKit.framework/Versions/4/QtWebKit
-    Expected in: /System/Library/Frameworks/CoreFoundation.framework/Versions/A/CoreFoundation
-
-Try the [4.7.0](http://get.qt.nokia.com/qt/source/qt-mac-opensource-4.7.0.dmg) release until this is remedied. 
-
-**An updated homebrew formula for qt will now install a snow-leopard compatible 4.8.1 release.  'brew install qt' now works on OS X 10.6**
-
-### Debian testing, unstable, stable (wheezy)
+### Debian testing, unstable, stable (wheezy), Ubuntu
 
     sudo apt-get install qt5-default libqt5webkit5-dev
-
-### Ubuntu 15.04 +
-fails to build against qt5, so instead use
-
-    apt-get install -y libqtwebkit-dev qt4-qmake
-    
-then
-    
-    export QMAKE=/usr/bin/qmake-qt4
-
-before your gem install
-
-### Ubuntu 14.04 (trusty; vagrant ubuntu/trusty64)
-fails to build against qt5, so instead use
-
-    apt-get install -y libqtwebkit-dev qt4-qmake
-
-If you're on a fresh install of Ubuntu 14.04 you'll also need:
-
-    sudo apt-get install g++
-
-### Ubuntu 10.04 LTS
-
-    sudo apt-get install libqt4-dev
-
-Note that the version of Qt distributed with Ubuntu 10.04 is not compatible with capybara-webkit >= 0.14. But, you can compile Qt from source following these [instructions](http://qt-project.org/doc/qt-4.8/install-x11.html).
-
-### Debian oldstable (squeeze)
-
-Debian squeeze only has qt 4.6. Either you need to:
-<ul>
-<li>Update to Debian stable (wheezy)—and then see above, or</li>
-<li>Install qt 4.8 from source, or</li>
-<li>Revert to capybara-webkit 0.12 and then do</li>
-</ul>
-    sudo apt-get install libqt4-dev
 
 ### Fedora
 
@@ -153,11 +98,7 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
 ### Arch Linux
 
-    pacman -S qt qtwebkit
-
-You will need to specify qt4's qmake by exporting the QMAKE environment variable
-
-    export QMAKE=/usr/lib/qt4/bin/qmake
+    pacman -S qt5-base qt5-webkit
 
 ### openSUSE 11.4
 
