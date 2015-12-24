@@ -323,7 +323,7 @@ should work.
 
 ### FreeBSD
 
-Install the webkit library port from /usr/ports/www/qt4-webkit.
+Install the webkit library port from /usr/ports/www/webkit-qt4.
 
 ### Windows
 
