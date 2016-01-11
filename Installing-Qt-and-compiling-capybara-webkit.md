@@ -78,7 +78,9 @@ Install Qt via [macports](http://www.macports.org/).
 
 ### Debian testing, unstable, stable (wheezy), Ubuntu
 
-    sudo apt-get install qt5-default libqt5webkit5-dev
+    sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
+
+[QtWebKit now requires gstreamer](https://github.com/thoughtbot/capybara-webkit/issues/782#issuecomment-157073749); without gstreamer you may get [`EOFError`s on `visit`](https://github.com/thoughtbot/capybara-webkit/issues/782).
 
 ### Fedora
 
