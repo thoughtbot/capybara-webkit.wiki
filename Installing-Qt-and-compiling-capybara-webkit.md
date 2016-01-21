@@ -9,6 +9,10 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 ### OS X El Capitan 10.11 and Yosemite 10.10
 #### Homebrew
 
+Install qt5 with homebrew:
+
+    brew install qt5
+
 The Homebrew formula for qt5 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
 
