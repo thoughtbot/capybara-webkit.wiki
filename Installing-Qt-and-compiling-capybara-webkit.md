@@ -352,6 +352,11 @@ eg C:\Qt\4.8.5
 
 It is essential that you install the Qt libraries with MinGW support, and not the ones who use `nmake` (provided by Visual Studio). In order to ensure that you've downloaded the correct version make sure `mingw` is part of the name of your downloaded binary.
 
+You will also need to configure and build Qt, run this from the root of your Qt installation:
+`configure.exe -platform win32-g++ -opensource  -debug -debug-and-release  -no-phonon  -fast  -nomake examples  -nomake demos  -no-dsp  -no-vcproj  -no-cetest  -no-s60  -qt-sql-odbc -qt-sql-sqlite -plugin-sql-odbc -plugin-sql-sqlite  -no-qt3support -no-opengl -no-openvg -no-incredibuild-xge`
+and then
+`mingw32-make`
+
 3) Run the DevKit installation scripts following the very clear directions for this step available [here](https://github.com/oneclick/rubyinstaller/wiki/Development-Kit)
 
 4) Update some system paths, eg if you install Ruby, DevKit and Qt in the directories shown above:
