@@ -25,6 +25,18 @@ After running this command you should get the following output:
     $ which qmake
     /usr/local/bin/qmake
 
+#### Macports
+
+Install qt5 with macports:
+```bash
+sudo port install qt5 # It's not qt5-mac anymore.
+```
+
+The default location for qt5's qmake is ```/opt/local/libexec/qt5/bin/qmake```.
+If the qmake on path is different, you can indicate the correct one with QMAKE environment variable.
+
+    QMAKE=/opt/local/libexec/qt5/bin/qmake gem install capybara-webkit
+
 ### OS X Mavericks 10.9 and Mountain Lion 10.8
 
 #### Qt Official Distribution
