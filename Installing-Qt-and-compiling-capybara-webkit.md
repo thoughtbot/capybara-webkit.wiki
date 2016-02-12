@@ -110,6 +110,13 @@ If you are using a recent version of Fedora, the ```qmake``` executable is now c
 
     export QMAKE=/usr/bin/qmake-qt4
 
+### Fedora 23
+
+To install using qt5:
+
+     [sudo] dnf install qt5-qtwebkit-devel
+     export QMAKE=/usr/bin/qmake-qt5
+
 ### Gentoo Linux
 
     emerge dev-qt/qtwebkit
