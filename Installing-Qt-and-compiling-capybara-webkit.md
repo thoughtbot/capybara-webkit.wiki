@@ -309,6 +309,18 @@ Lastly:
 sudo ln -s /usr/local/Trolltech/Qt-4.8.6/bin/qmake /usr/bin/qmake
 ```
 
+### CentOS 6.7
+
+Instead of compiling source code, add the EPEL repository and qt5-webkit-devel by performing:
+
+```
+sudo yum install epel-release
+sudo yum install qt5-qtwebkit-devel
+QMAKE=/usr/lib64/qt5/bin/qmake gem install capybara-webkit
+```
+
+It's that easy! (If you want qmake to always work, add /usr/lib64/qt5/bin/ to your PATH variable)
+
 ### CentOS 5.8 (and possibly below)
 
     vim /etc/yum.repos.d/atrpms-testing.repo
