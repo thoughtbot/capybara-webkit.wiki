@@ -366,7 +366,8 @@ Install the webkit library port from /usr/ports/www/webkit-qt4.
 
 You need a working Ruby installation that behaves well with a proper mingw32 compilation toolchain. 
 
-Download the latest Ruby version and DevKit from [here](http://rubyinstaller.org/downloads), the compilation toolchain you need is Qt libraries v4.8.5 for Windows or higher, from [here](https://download.qt.io/archive/qt/4.8/4.8.5/). You'll also need a code editor or IDE (eg, Notepad++ , Sublimetext , Brackets).
+Download the latest Ruby version and DevKit from [here](http://rubyinstaller.org/downloads), the compilation toolchain you need is Qt libraries v4.8.5 for Windows or higher, from [here](https://download.qt.io/archive/qt/4.8/4.8.5/) and MinGW from [here](http://www.mingw.org/).
+You'll also need a code editor or IDE (eg, Notepad++ , Sublimetext , Brackets).
 
 Avoid installing in directory paths that have directory names with 'white space'.  eg, C:\Ruby193 is good, whereas avoid C:\Program Files\Ruby193 because it has a 'whitespace' between _Program_ and _Files_.
 
@@ -392,7 +393,7 @@ and then
 
 4) Update some system paths, eg if you install Ruby, DevKit and Qt in the directories shown above:
 
-      From ‘Start’, right click ‘Computer’, click ‘Advanced System Settings’, [if prompted, allow systemadvancedproperties.exe to run], click ‘Advanced’ tab, click ‘Environment variables…’ button, select ‘Path’ under user variables, click ‘edit’, and enter the following: C:\Ruby193\bin; c:\qt\4.8.5\bin;c:\devkit;c:\devkit\bin
+      From ‘Start’, right click ‘Computer’, click ‘Advanced System Settings’, [if prompted, allow systemadvancedproperties.exe to run], click ‘Advanced’ tab, click ‘Environment variables…’ button, select ‘Path’ under user variables, click ‘edit’, and enter the following: C:\Ruby193\bin; c:\qt\4.8.5\bin;c:\devkit;c:\devkit\bin;C:\MinGW\msys\1.0\bin;C:\MinGW\bin
 
 5) Perform the famous [Frommel Workaround](https://bugreports.qt-project.org/browse/QTBUG-27237):
 
