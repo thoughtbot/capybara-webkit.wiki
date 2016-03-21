@@ -9,9 +9,11 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 ### OS X El Capitan 10.11 and Yosemite 10.10
 #### Homebrew
 
-Install qt5 with homebrew:
+Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt project has dropped the WebKit bindings from binary releases in 5.6.
 
-    brew install qt5
+Install Qt 5.5 with homebrew:
+
+    brew install https://raw.githubusercontent.com/Homebrew/homebrew/f802822b0fa35ad362aebd0101ccf83a638bed37/Library/Formula/qt5.rb
 
 The Homebrew formula for qt5 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
