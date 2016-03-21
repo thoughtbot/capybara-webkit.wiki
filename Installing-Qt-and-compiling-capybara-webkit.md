@@ -13,14 +13,15 @@ Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt proje
 
 Install Qt 5.5 with homebrew:
 
-    brew install https://raw.githubusercontent.com/Homebrew/homebrew/f802822b0fa35ad362aebd0101ccf83a638bed37/Library/Formula/qt5.rb
+    brew tap homebrew/versions
+    brew install qt55
 
 The Homebrew formula for qt5 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
 
 To force Homebrew to symlink those binaries into your `/usr/local/bin` directory you can run: 
 
-    brew link --force qt5
+    brew link --force qt55
 
 After running this command you should get the following output:
 
