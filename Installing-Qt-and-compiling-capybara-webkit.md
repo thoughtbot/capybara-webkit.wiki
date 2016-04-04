@@ -101,6 +101,12 @@ Install Qt via [macports](http://www.macports.org/).
 
 [QtWebKit now requires gstreamer](https://github.com/thoughtbot/capybara-webkit/issues/782#issuecomment-157073749); without gstreamer you may get [`EOFError`s on `visit`](https://github.com/thoughtbot/capybara-webkit/issues/782).
 
+### Ubuntu Trusty (14.04)
+
+    sudo apt-get install libqtwebkit-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
+
+You should use qt4, using qt5 will fail with [g++: internal compiler error: Segmentation fault (program cc1plus)](https://github.com/thoughtbot/capybara-webkit/issues/809)
+
 ### Fedora
 
     yum install qt-webkit-devel
