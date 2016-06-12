@@ -115,7 +115,7 @@ Install Qt via [macports](http://www.macports.org/).
 
 ### Ubuntu Trusty (14.04)
 
-   `sudo apt-get install libqt4-dev libqtwebkit-dev`
+    sudo apt-get install libqt4-dev libqtwebkit-dev
 
 ### Fedora
 
