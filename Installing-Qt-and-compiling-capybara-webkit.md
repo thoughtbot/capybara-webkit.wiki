@@ -115,7 +115,7 @@ Install Qt via [macports](http://www.macports.org/).
 
 ### Ubuntu Trusty (14.04)
 
-If you know how to compile using Qt 5 under Ubuntu Trusty, please edit this page and add instructions.
+   `sudo apt-get install libqt4-dev libqtwebkit-dev`
 
 ### Fedora
 
