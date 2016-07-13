@@ -107,7 +107,7 @@ Install Qt via [macports](http://www.macports.org/).
 
     sudo port install qt5-mac
 
-### Debian testing, unstable, stable (wheezy), Ubuntu
+### Debian testing, unstable, stable (wheezy, Jessie), gitlab-ci, Ubuntu
 
     sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
 
