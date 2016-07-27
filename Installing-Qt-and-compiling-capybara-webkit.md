@@ -140,9 +140,9 @@ To install using qt5:
 
     pacman -S qt5-base qt5-webkit
 
-### openSUSE 11.4
+### openSUSE 13.2, openSUSE Leap 42.1
 
-If you know how to compile using Qt 5 under openSUSE, please edit this page and add instructions.
+zypper install libqt4-devel libQtWebKit-devel
 
 ### CentOS 7
 
