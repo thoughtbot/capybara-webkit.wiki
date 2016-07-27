@@ -142,7 +142,7 @@ To install using qt5:
 
 ### openSUSE 13.2, openSUSE Leap 42.1
 
-zypper install libqt4-devel libQtWebKit-devel
+    zypper install libqt4-devel libQtWebKit-devel
 
 ### CentOS 7
 
