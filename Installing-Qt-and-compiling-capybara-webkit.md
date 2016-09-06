@@ -125,7 +125,7 @@ Install Qt via [macports](http://www.macports.org/).
 
 If you know how to compile using Qt 5 under Fedora 16, please edit this page and add instructions.
 
-### Fedora 23
+### Fedora 23, 24
 
 To install using qt5:
 
