@@ -18,7 +18,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     which qmake # to see where it links
     rm `which qmake` # IF it is linking to an old version 
 
-### MacOS Sierra 10.12
+### XCode 8.0
 
 With XCode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
 
