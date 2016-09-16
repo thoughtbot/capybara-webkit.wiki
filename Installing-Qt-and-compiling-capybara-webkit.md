@@ -18,13 +18,39 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     which qmake # to see where it links
     rm `which qmake` # IF it is linking to an old version 
 
+### Table of Contents
++ [XCode 8.0](#xcode-80)
++ [OS X El Capitan 10.11 and Yosemite 10.10](#os-x-el-capitan-1011-and-yosemite-1010)
+    - [Homebrew](#homebrew)
+    - [Macports](#macports)
++ [OS X Mavericks 10.9 and Mountain Lion 10.8](#os-x-mavericks-109-and-mountain-lion-108)
+    - [Qt Official Distribution](#qt-official-distribution)
+    - [Homebrew](#homebrew-1)
+    - [Video playback (mp4) on OSX requires Qt 5](#video-playback-mp4-on-osx-requires-qt-5)
++ [OS X Lion 10.7](#os-x-lion-107)
+    - [Homebrew](#homebrew-2)
+    - [Macports](#macports-1)
++ [Debian testing, unstable, stable (wheezy, Jessie), gitlab-ci, Ubuntu](#debian-testing-unstable-stable-wheezy-jessie-gitlab-ci-ubuntu)
++ [Ubuntu Trusty (14.04)](#ubuntu-trusty-1404)
++ [Fedora](#fedora)
++ [Fedora 16](#fedora-16)
++ [Fedora 23, 24](#fedora-23-24)
++ [Gentoo Linux](#gentoo-linux)
++ [Arch Linux](#arch-linux)
++ [openSUSE 13.2, openSUSE Leap 42.1](#opensuse-132-opensuse-leap-421)
++ [CentOS 7](#centos-7)
++ [CentOS 6.7](#centos-67)
++ [CentOS 5.8 (and possibly below)](#centos-58-and-possibly-below)
++ [FreeBSD](#freebsd)
++ [Windows](#windows)
+
 ### XCode 8.0
 
 With XCode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
 
-1. Find the Qt install folder, most likely in `/usr/local/Cellar/qt5`
-2. Open in a text editor the file at Qt_install_folder/[Qt version]/clang_64/mkspecs/features/mac/default_pre.prf
-3. If you can't find it, look for it by searching all files for the following line
+1. Find the Qt install folder, which will depend on your package manager's settings: `/usr/local/Cellar/qt55` for Homebrew, `/opt/local/libexec/qt5(-mac)` for macports
+2. Open `[Qt_install_folder]/[Qt_version](/clang_64 || )/mkspecs/features/mac/default_pre.prf` in a text editor
+3. If you can't find the file, look for it by searching all files for the following line by running `grep -rn /usr/bin/xcrun .` in the `[Qt_install_folder]` or `[Qt_version]` directory
 4. Find the line with this text (for me it was line 15):
 
         isEmpty($$list($$system("/usr/bin/xcrun -find xcrun 2>/dev/null")))): \
