@@ -62,6 +62,9 @@ With XCode 8.0, when trying to compile the gem you may get the error `Project ER
 5. Save & re-install the gem
 
 ### OS X El Capitan 10.11 and Yosemite 10.10
+
+Install with either homebrew or macports
+
 #### Homebrew
 
 Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt project has dropped the WebKit bindings from binary releases in 5.6.
