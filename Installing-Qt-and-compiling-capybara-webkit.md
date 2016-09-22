@@ -79,7 +79,7 @@ The Homebrew formula for qt5 is keg only which means binaries like `qmake` will 
 
 To force Homebrew to symlink those binaries into your `/usr/local/bin` directory you can run: 
 
-    brew link --force qt55
+    brew link --force qt5
 
 After running this command you should get the following output:
 
