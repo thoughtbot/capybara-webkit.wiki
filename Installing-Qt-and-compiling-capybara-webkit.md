@@ -90,7 +90,7 @@ After running this command you should get the following output:
 
 Install qt5 with macports:
 ```bash
-sudo port install qt5 # It's not qt5-mac anymore.
+sudo port install qt5 qt5-qtwebkit # It's not qt5-mac anymore.
 ```
 
 The default location for qt5's qmake is ```/opt/local/libexec/qt5/bin/qmake```.
