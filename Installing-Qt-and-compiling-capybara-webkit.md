@@ -64,7 +64,7 @@ With XCode 8.0, when trying to compile the gem you may get the error `Project ER
 3. If you can't find the file, look for it by searching all files for the following line by running `grep -rn /usr/bin/xcrun .` in the `[Qt_install_folder]` or `[Qt_version]` directory
 4. Find the line with this text (for me it was line 15):
 
-        isEmpty($$list($$system("/usr/bin/xcrun -find xcrun 2>/dev/null")))): \
+        isEmpty($$list($$system("/usr/bin/xcrun -find xcrun 2>/dev/null"))): \
 
     Replace line with:
 
