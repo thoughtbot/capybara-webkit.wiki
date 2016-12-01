@@ -53,7 +53,7 @@ Qt 5.5 compilation is broken on Sierra, but we can work around that by directly 
 2. Follow the instructions in the [XCode 8.0](#xcode-80) section below. You can find the `default_pre.prf` file at `/Users/your_user_name/Qt5.5.1/5.5/clang_64/mkspecs/features/mac/default_pre.prf`.
 3. Install `capybara-webkit` with `PATH=/Users/your_user_name/Qt5.5.1/5.5/clang_64/bin:$PATH gem install capybara-webkit`
 
-As an alternative to downloading the binary Qt 5.5.1, you can also install (currently) Qt 5.7.0 using homebrew using the following command: `brew install qt5 --with-qtwebkit`. The flag is needed as qtwebkit is no longer included in Qt by default. Installing this way takes a while as it compiles Qt completely from source (on a 2GHz i7 Macbook Air it took nearly 4 hours).
+As an alternative to downloading the binary Qt 5.5.1, you can also install (currently) Qt 5.7.0 using homebrew using the following command: `brew install qt5 --with-qtwebkit`. The flag is needed as qtwebkit is no longer included in Qt by default. Installing this way takes a while as it compiles Qt completely from source (on a 2GHz i7 Macbook Air it took nearly 4 hours). Upon completion you may need to force Homebrew to symlink those binaries into your `/usr/local/bin` directory by running the following command: `brew link --force qt5`.
 
 ### XCode 8.0
 
