@@ -226,7 +226,7 @@ If you know how to compile using Qt 5 under CentOS 5.8, please edit this page an
 
 ```
 apk add qt5-qtwebkit-dev
-MAKE=/usr/lib/qt5/bin/qmake gem install capybara-webkit
+QMAKE=/usr/lib/qt5/bin/qmake gem install capybara-webkit
 ```
 
 ### FreeBSD
