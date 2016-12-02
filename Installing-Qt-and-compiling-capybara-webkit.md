@@ -42,6 +42,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [CentOS 7](#centos-7)
 + [CentOS 6.7](#centos-67)
 + [CentOS 5.8 (and possibly below)](#centos-58-and-possibly-below)
++ [Alpine Linux 3.4](#alpine-linux-34)
 + [FreeBSD](#freebsd)
 + [Windows](#windows)
 
@@ -220,6 +221,13 @@ It's that easy! (If you want qmake to always work, add /usr/lib64/qt5/bin/ to yo
 ### CentOS 5.8 (and possibly below)
 
 If you know how to compile using Qt 5 under CentOS 5.8, please edit this page and add instructions.
+
+### Alpine Linux 3.4
+
+```
+apk add qt5-qtwebkit-dev
+MAKE=/usr/lib/qt5/bin/qmake gem install capybara-webkit
+```
 
 ### FreeBSD
 
