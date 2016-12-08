@@ -10,9 +10,12 @@ Please include a debug log and all versions in use when reporting a crash.
 
 ## Debug Log
 
-If you encounter one of these errors, please set your driver to to `:webkit_debug` and attach all output from your test to the issue. Without this output, we can't do much to fix your issue.
-
-    Capybara.javascript_driver = :webkit_debug
+If you encounter one of these errors, please set your driver to debug mode and attach all output from your test to the issue. Without this output, we can't do much to fix your issue.
+```ruby
+Capybara::Webkit.configure do |config|
+  config.debug = true
+end
+```
 
 ## Versions
 
