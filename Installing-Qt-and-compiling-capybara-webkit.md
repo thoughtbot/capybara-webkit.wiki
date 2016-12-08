@@ -20,7 +20,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 
 ### Table of Contents
 + [macOS Sierra 10.12](#macos-sierra-1012)
-+ [XCode 8.0](#xcode-80)
++ [Xcode 8.0](#xcode-80)
 + [OS X El Capitan 10.11 and Yosemite 10.10](#os-x-el-capitan-1011-and-yosemite-1010)
     - [Homebrew](#homebrew)
     - [Macports](#macports)
@@ -51,14 +51,14 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 Qt 5.5 compilation is broken on Sierra, but we can work around that by directly using the Qt 5.5 binaries.
 
 1. Download and install [qt-opensource-mac-x64-clang-5.5.1.dmg](https://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-mac-x64-clang-5.5.1.dmg) from the [Qt website](https://download.qt.io/archive/qt/5.5/5.5.1). Default options are fine.
-2. Follow the instructions in the [XCode 8.0](#xcode-80) section below. You can find the `default_pre.prf` file at `/Users/your_user_name/Qt5.5.1/5.5/clang_64/mkspecs/features/mac/default_pre.prf`.
+2. Follow the instructions in the [Xcode 8.0](#xcode-80) section below. You can find the `default_pre.prf` file at `/Users/your_user_name/Qt5.5.1/5.5/clang_64/mkspecs/features/mac/default_pre.prf`.
 3. Install `capybara-webkit` with `PATH=/Users/your_user_name/Qt5.5.1/5.5/clang_64/bin:$PATH gem install capybara-webkit`
 
 As an alternative to downloading the binary Qt 5.5.1, you can also install (currently) Qt 5.7.0 using homebrew using the following command: `brew install qt5 --with-qtwebkit`. The flag is needed as qtwebkit is no longer included in Qt by default. Installing this way takes a while as it compiles Qt completely from source (on a 2GHz i7 Macbook Air it took nearly 4 hours). Upon completion you may need to force Homebrew to symlink those binaries into your `/usr/local/bin` directory by running the following command: `brew link --force qt5`.
 
-### XCode 8.0
+### Xcode 8.0
 
-With XCode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
+With Xcode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
 
 1. Find the Qt install folder, which will depend on your package manager's settings: `/usr/local/Cellar/qt55` for Homebrew, `/opt/local/libexec/qt5(-mac)` for macports
 2. Open `[Qt_install_folder]/[Qt_version](/clang_64 || )/mkspecs/features/mac/default_pre.prf` in a text editor
