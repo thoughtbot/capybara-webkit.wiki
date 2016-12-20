@@ -60,7 +60,7 @@ As an alternative to downloading the binary Qt 5.5.1, you can also install (curr
 
 With Xcode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
 
-1. Find the Qt install folder, which will depend on your package manager's settings: `/usr/local/Cellar/qt5` for Homebrew, `/opt/local/libexec/qt5(-mac)` for macports
+1. Find the Qt install folder, which will depend on your package manager's settings: `/usr/local/Cellar/qt55` for Homebrew, `/opt/local/libexec/qt5(-mac)` for macports
 2. Open `[Qt_install_folder]/[Qt_version](/clang_64 || )/mkspecs/features/mac/default_pre.prf` in a text editor
 3. If you can't find the file, look for it by searching all files for the following line by running `grep -rn /usr/bin/xcrun .` in the `[Qt_install_folder]` or `[Qt_version]` directory
 4. Find the line with this text (for me it was line 15):
@@ -84,14 +84,14 @@ Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt proje
 Install Qt 5.5 with homebrew:
 
     brew tap homebrew/versions
-    brew install qt5
+    brew install qt55
 
-The Homebrew formula for qt5 is keg only which means binaries like `qmake` will not be symlinked into your 
+The Homebrew formula for qt55 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
 
 To force Homebrew to symlink those binaries into your `/usr/local/bin` directory you can run: 
 
-    brew link --force qt5
+    brew link --force qt55
 
 After running this command you should get the following output:
 
