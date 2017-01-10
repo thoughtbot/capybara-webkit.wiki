@@ -33,9 +33,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     - [Macports](#macports-1)
 + [Debian testing, unstable, stable (wheezy, Jessie), gitlab-ci, Ubuntu](#debian-testing-unstable-stable-wheezy-jessie-gitlab-ci-ubuntu)
 + [Ubuntu Trusty (14.04)](#ubuntu-trusty-1404)
-+ [Fedora](#fedora)
-+ [Fedora 16](#fedora-16)
-+ [Fedora 23, 24](#fedora-23-24)
++ [Fedora 24, 25](#fedora-24-25)
 + [Gentoo Linux](#gentoo-linux)
 + [Arch Linux](#arch-linux)
 + [openSUSE 13.2, openSUSE Leap 42.1](#opensuse-132-opensuse-leap-421)
@@ -175,15 +173,7 @@ Install Qt via [macports](http://www.macports.org/).
 
     sudo apt-get install libqt4-dev libqtwebkit-dev
 
-### Fedora
-
-    yum install qt-webkit-devel
-
-### Fedora 16
-
-If you know how to compile using Qt 5 under Fedora 16, please edit this page and add instructions.
-
-### Fedora 23, 24
+### Fedora 24, 25
 
 To install using qt5:
 
