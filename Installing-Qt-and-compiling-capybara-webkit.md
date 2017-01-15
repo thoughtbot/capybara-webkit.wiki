@@ -48,8 +48,9 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 
 Qt 5.5 compilation is broken on Sierra, but we can work around that by directly using the Qt 5.5 binaries.
 
-1. Download and install [qt-opensource-mac-x64-clang-5.5.1.dmg](https://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-mac-x64-clang-5.5.1.dmg) from the [Qt website](https://download.qt.io/archive/qt/5.5/5.5.1). Default options are fine.
+1. Download and install [qt-opensource-mac-x64-clang-5.5.1.dmg](https://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-mac-x64-clang-5.5.1.dmg) from the [Qt website](https://download.qt.io/archive/qt/5.5/5.5.1). 
   - Verify download using [securely published checksum](https://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-mac-x64-clang-5.5.1.dmg.mirrorlist)
+  - Install with default options
 2. Follow the instructions in the [Xcode 8.0](#xcode-80) section below. You can find the `default_pre.prf` file at `~/Qt5.5.1/5.5/clang_64/mkspecs/features/mac/default_pre.prf`.
 3. Install `capybara-webkit` with `PATH=~/Qt5.5.1/5.5/clang_64/bin:$PATH gem install capybara-webkit`
 
