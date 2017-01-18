@@ -186,6 +186,11 @@ To install using qt5:
 
     emerge dev-qt/qtwebkit
 
+Having both qt4 and qt5 on your system at once might cause trouble when compiling capybara-webkit, due to the qmake linking to qt4, when the package `dev-qt/qtwebkit` was installed for qt5. To resolve this issue, specify the qt/qmake version manually: 
+
+    export QT_SELECT=qt5
+    bundle install OR gem install capybara-webkit
+
 ### Arch Linux
 
     pacman -S qt5-base qt5-webkit
