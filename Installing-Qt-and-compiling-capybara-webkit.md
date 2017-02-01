@@ -203,7 +203,13 @@ Having both qt4 and qt5 on your system at once might cause trouble when compilin
 
 ### CentOS 7
 
-If you know how to compile using Qt 5 under CentOS 7, please edit this page and add instructions.
+You can compile the source code, but adding the epel repository is way faster and easier:
+
+```
+sudo yum install epel-release
+sudo yum install qt5-qtwebkit-devel
+QMAKE=/usr/lib64/qt5/bin/qmake gem install capybara-webkit
+```
 
 ### CentOS 6.7
 
