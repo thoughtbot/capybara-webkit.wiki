@@ -243,7 +243,7 @@ If you know how to compile using Qt 5 under FreeBSD, please edit this page and a
 Install the **32 bits** version of ruby 2.3:  
 https://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.3.3.exe
 
-Install the **32 bits** version of DevKit 4.7:  
+Install the **32 bits** version of DevKit for MinGW 4.7:  
 https://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe
 
 Link DevKit and ruby following the quick start instructions:  
