@@ -264,7 +264,7 @@ gem install capybara-webkit
 You’ll get an error like this one: No such file or directory @ rb_sysopen - src/debug/webkit_server.exe (Errno::ENOENT)  
 Go to:  
 ```
-c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-\*.\*.\*\src\release\  
+c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-*.*.*\src\release\  
 ```
 copy webkit-server.exe to a temporary location  
 Execute again:  
@@ -273,6 +273,6 @@ gem install capybara-webkit
 ```
 Before it finishes compiling copy webkit-server.exe to:  
 ```
-c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-\*.\*.\*\src\debug\  
+c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-*.*.*\src\debug\  
 ```
 After the step above, the gem should be successfully compiled.  
