@@ -240,4 +240,39 @@ If you know how to compile using Qt 5 under FreeBSD, please edit this page and a
 
 ### Windows
 
-If you know how to compile using Qt 5 under Windows, please edit this page and add instructions.
+Install the **32 bits** version of ruby 2.3:  
+https://dl.bintray.com/oneclick/rubyinstaller/rubyinstaller-2.3.3.exe
+
+Install the **32 bits** version of DevKit 4.7:  
+https://dl.bintray.com/oneclick/rubyinstaller/DevKit-mingw64-32-4.7.2-20130224-1151-sfx.exe
+
+Link DevKit and ruby following the quick start instructions:  
+https://github.com/oneclick/rubyinstaller/wiki/Development-Kit#quick-start
+
+Download the **32 bits** QT installer for windows:  
+http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe
+
+Use the installer in the step above and install the QT 5.0.2 / MinGW 4.7 version.  
+Add this to your PATH environment variable:  
+```
+c:\Qt\5.0.2\mingw47_32\bin\  
+```
+Execute this:
+```ruby
+gem install capybara-webkit  
+```
+You’ll get an error like this one: No such file or directory @ rb_sysopen - src/debug/webkit_server.exe (Errno::ENOENT)  
+Go to:  
+```
+c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-\*.\*.\*\src\release\  
+```
+copy webkit-server.exe to a temporary location  
+Execute again:  
+```ruby
+gem install capybara-webkit
+```
+Before it finishes compiling copy webkit-server.exe to:  
+```
+c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-\*.\*.\*\src\debug\  
+```
+After the step above, the gem should be successfully compiled.  
