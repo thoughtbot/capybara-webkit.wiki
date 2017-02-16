@@ -33,6 +33,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     - [Macports](#macports-1)
 + [Debian testing, unstable, stable (wheezy, Jessie), gitlab-ci, Ubuntu](#debian-testing-unstable-stable-wheezy-jessie-gitlab-ci-ubuntu)
 + [Ubuntu Trusty (14.04)](#ubuntu-trusty-1404)
++ [Ubuntu Xenial (16.04)](#ubuntu-xenial-1604)
 + [Fedora 24, 25](#fedora-24-25)
 + [Gentoo Linux](#gentoo-linux)
 + [Arch Linux](#arch-linux)
@@ -176,6 +177,10 @@ Install Qt via [macports](http://www.macports.org/).
 ### Ubuntu Trusty (14.04)
 
     sudo apt-get install libqt4-dev libqtwebkit-dev
+
+### Ubuntu Xenial (16.04)
+
+    sudo apt-get install qt5-default libqt5webkit5-dev
 
 ### Fedora 24, 25
 
