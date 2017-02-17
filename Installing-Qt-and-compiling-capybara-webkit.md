@@ -214,6 +214,7 @@ You can compile the source code, but adding the epel repository is way faster an
 sudo yum install epel-release
 sudo yum install qt5-qtwebkit-devel
 QMAKE=/usr/lib64/qt5/bin/qmake gem install capybara-webkit
+echo "PATH=/usr/lib64/qt5/bin:$PATH" >> ~/.bash_profile
 ```
 
 ### CentOS 6.7
