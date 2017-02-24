@@ -59,6 +59,8 @@ As an alternative to downloading the binary Qt 5.5.1, you can also install (curr
 
 Upon completion you may need to force Homebrew to symlink those binaries into your `/usr/local/bin` directory by running the following command: `brew link --force qt5`.
 
+I had no troubles building Qt 5.8.0 through `homebrew` with the above command, but bundler still failed to  find `qmake`. I had to add the path to `qmake` to my bash path using `export PATH=$PATH:/usr/local/Cellar/qt5/5.8.0_1/bin` (as I was using `homebrew`). The path may of course vary according to the version you happen to pick up.
+
 ### Xcode 8.0
 
 With Xcode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
