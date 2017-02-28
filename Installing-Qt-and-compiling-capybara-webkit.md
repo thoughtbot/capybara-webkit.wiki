@@ -61,6 +61,14 @@ Upon completion you may need to force Homebrew to symlink those binaries into yo
 
 I had no troubles building Qt 5.8.0 through `homebrew` with the above command, but bundler still failed to  find `qmake`. I had to add the path to `qmake` to my bash path using `export PATH=$PATH:/usr/local/Cellar/qt5/5.8.0_1/bin` (as I was using `homebrew`). The path may of course vary according to the version you happen to pick up.
 
+Homebrew only: a [comment on issue #885](https://github.com/thoughtbot/capybara-webkit/issues/885#issuecomment-199502619) has simpler instructions; the following are the commands to execute
+
+    brew tap homebrew/versions
+    brew install qt55
+    brew link --force qt55
+
+With the addition of changing your PATH from `/usr/local/opt/qt5/bin/qmake` to `/usr/local/opt/qt55/bin/qmake`.
+
 ### Xcode 8.0
 
 With Xcode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
