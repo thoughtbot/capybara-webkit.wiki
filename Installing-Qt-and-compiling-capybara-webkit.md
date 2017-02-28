@@ -19,9 +19,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     rm `which qmake` # IF it is linking to an old version 
 
 ### Table of Contents
-+ [macOS Sierra 10.12](#macos-sierra-1012)
-+ [Xcode 8.0](#xcode-80)
-+ [OS X El Capitan 10.11 and Yosemite 10.10](#os-x-el-capitan-1011-and-yosemite-1010)
++ [macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10](#macos-sierra-1012-el-capitan-1011-and-yosemite-1010)
     - [Homebrew](#homebrew)
     - [Macports](#macports)
 + [OS X Mavericks 10.9 and Mountain Lion 10.8](#os-x-mavericks-109-and-mountain-lion-108)
@@ -45,59 +43,17 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [FreeBSD](#freebsd)
 + [Windows](#windows)
 
-### macOS Sierra 10.12
-
-Qt 5.5 compilation is broken on Sierra, but we can work around that by directly using the Qt 5.5 binaries.
-
-1. Download and install [qt-opensource-mac-x64-clang-5.5.1.dmg](https://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-mac-x64-clang-5.5.1.dmg) from the [Qt website](https://download.qt.io/archive/qt/5.5/5.5.1). 
-  - Verify download using [securely published checksum](https://download.qt.io/archive/qt/5.5/5.5.1/qt-opensource-mac-x64-clang-5.5.1.dmg.mirrorlist)
-  - Install with default options
-2. Follow the instructions in the [Xcode 8.0](#xcode-80) section below. You can find the `default_pre.prf` file at `~/Qt5.5.1/5.5/clang_64/mkspecs/features/mac/default_pre.prf`.
-3. Install `capybara-webkit` with `PATH=~/Qt5.5.1/5.5/clang_64/bin:$PATH gem install capybara-webkit`
-
-As an alternative to downloading the binary Qt 5.5.1, you can also install (currently) Qt 5.8.0 using homebrew using the following command: `brew install qt5 --with-qtwebkit`. The flag is needed as qtwebkit is no longer included in Qt by default. Installing this way takes a while as it compiles Qt completely from source (on a 2GHz i7 Macbook Air it took nearly 4 hours or 2hrs on a 2.7GHz i7 MacBook Pro).
-
-Upon completion you may need to force Homebrew to symlink those binaries into your `/usr/local/bin` directory by running the following command: `brew link --force qt5`.
-
-I had no troubles building Qt 5.8.0 through `homebrew` with the above command, but bundler still failed to  find `qmake`. I had to add the path to `qmake` to my bash path using `export PATH=$PATH:/usr/local/Cellar/qt5/5.8.0_1/bin` (as I was using `homebrew`). The path may of course vary according to the version you happen to pick up.
-
-Homebrew only: a [comment on issue #885](https://github.com/thoughtbot/capybara-webkit/issues/885#issuecomment-199502619) has simpler instructions; the following are the commands to execute
-
-    brew tap homebrew/versions
-    brew install qt55
-    brew link --force qt55
-
-With the addition of changing your PATH from `/usr/local/opt/qt5/bin/qmake` to `/usr/local/opt/qt55/bin/qmake`.
-
-### Xcode 8.0
-
-With Xcode 8.0, when trying to compile the gem you may get the error `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` — even *after* confirming the license agreement. This is an [upstream Qt bug](https://bugreports.qt.io/browse/QTBUG-55649) that can be worked around by following these instructions:
-
-1. Find the Qt install folder, which will depend on your package manager's settings: `/usr/local/Cellar/qt55` for Homebrew, `/opt/local/libexec/qt5(-mac)` for macports
-2. Open `[Qt_install_folder]/[Qt_version](/clang_64 || )/mkspecs/features/mac/default_pre.prf` in a text editor
-3. If you can't find the file, look for it by searching all files for the following line by running `grep -rn /usr/bin/xcrun .` in the `[Qt_install_folder]` or `[Qt_version]` directory
-4. Find the line with this text (for me it was line 15):
-
-        isEmpty($$list($$system("/usr/bin/xcrun -find xcrun 2>/dev/null"))): \
-
-    Replace line with:
-
-        isEmpty($$list($$system("/usr/bin/xcrun -find xcodebuild 2>/dev/null"))): \
-
-5. Save & re-install the gem
-
-### OS X El Capitan 10.11 and Yosemite 10.10
+### macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10
 
 Install with either homebrew or macports
 
 #### Homebrew
 
-Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt project has dropped the WebKit bindings from binary releases in 5.6. 
+Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt project has dropped the WebKit bindings from binary releases in 5.6.
 
 Install Qt 5.5 with homebrew:
 
-    brew tap homebrew/versions
-    brew install qt55
+    brew install qt@5.5
 
 The Homebrew formula for qt55 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
@@ -184,13 +140,13 @@ Install Qt via [macports](http://www.macports.org/).
 
 [QtWebKit now requires gstreamer](https://github.com/thoughtbot/capybara-webkit/issues/782#issuecomment-157073749); without gstreamer you may get [`EOFError`s on `visit`](https://github.com/thoughtbot/capybara-webkit/issues/782).
 
-### Ubuntu Trusty (14.04)
-
-    sudo apt-get install libqt4-dev libqtwebkit-dev
-
 ### Ubuntu Xenial (16.04)
 
     sudo apt-get install qt5-default libqt5webkit5-dev
+
+### Ubuntu Trusty (14.04)
+
+    sudo apt-get install libqt4-dev libqtwebkit-dev
 
 ### Fedora 24, 25
 
