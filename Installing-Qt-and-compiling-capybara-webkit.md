@@ -55,12 +55,12 @@ Install Qt 5.5 with homebrew:
 
     brew install qt@5.5
 
-The Homebrew formula for qt55 is keg only which means binaries like `qmake` will not be symlinked into your 
+The Homebrew formula for qt@5.5 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
 
 To force Homebrew to symlink those binaries into your `/usr/local/bin` directory you can run: 
 
-    brew link --force qt55
+    brew link --force qt@5.5
 
 After running this command you should get the following output:
 
