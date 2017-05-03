@@ -29,9 +29,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [OS X Lion 10.7](#os-x-lion-107)
     - [Homebrew](#homebrew-2)
     - [Macports](#macports-1)
-+ [Debian testing, unstable, stable (wheezy, Jessie), gitlab-ci, Ubuntu](#debian-testing-unstable-stable-wheezy-jessie-gitlab-ci-ubuntu)
-+ [Ubuntu Xenial (16.04)](#ubuntu-xenial-1604)
-+ [Ubuntu Trusty (14.04)](#ubuntu-trusty-1404)
++ [Debian & Ubuntu](#debian-&-ubuntu)
 + [Fedora 24, 25](#fedora-24-25)
 + [Gentoo Linux](#gentoo-linux)
 + [Arch Linux](#arch-linux)
@@ -134,19 +132,11 @@ Install Qt via [macports](http://www.macports.org/).
 
     sudo port install qt5-mac
 
-### Debian testing, unstable, stable (wheezy, Jessie), gitlab-ci, Ubuntu
+### Debian & Ubuntu
 
     sudo apt-get install qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
 
 [QtWebKit now requires gstreamer](https://github.com/thoughtbot/capybara-webkit/issues/782#issuecomment-157073749); without gstreamer you may get [`EOFError`s on `visit`](https://github.com/thoughtbot/capybara-webkit/issues/782).
-
-### Ubuntu Xenial (16.04)
-
-    sudo apt-get install qt5-default libqt5webkit5-dev
-
-### Ubuntu Trusty (14.04)
-
-    sudo apt-get install libqt4-dev libqtwebkit-dev
 
 ### Fedora 24, 25
 
