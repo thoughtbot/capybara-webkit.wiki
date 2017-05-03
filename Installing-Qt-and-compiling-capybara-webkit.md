@@ -29,7 +29,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [OS X Lion 10.7](#os-x-lion-107)
     - [Homebrew](#homebrew-2)
     - [Macports](#macports-1)
-+ [Debian & Ubuntu](#debian-&-ubuntu)
++ [Debian & Ubuntu](#debian--ubuntu)
 + [Fedora 24, 25](#fedora-24-25)
 + [Gentoo Linux](#gentoo-linux)
 + [Arch Linux](#arch-linux)
