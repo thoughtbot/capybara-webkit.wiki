@@ -156,7 +156,9 @@ Having both qt4 and qt5 on your system at once might cause trouble when compilin
 
 ### Arch Linux
 
-_Must be installed without the use of pacman on Arch as pacman can only install version 5.8 which is no compatible, 5.5 is needed._
+    sudo pacman -S qt5-webkit
+
+This pulls all the other dependencies, such as `qt5-base` and `openssl-1.0`, and some `xcb`-related packages.
 
 ### openSUSE 13.2, openSUSE Leap 42.1
 
