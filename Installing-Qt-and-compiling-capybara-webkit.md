@@ -241,4 +241,4 @@ Before it finishes compiling copy webkit-server.exe to:
 ```
 c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-*.*.*\src\debug\  
 ```
-After the step above, the gem should be successfully compiled.
+After the step above, the gem should be successfully compiled.  
