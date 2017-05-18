@@ -243,15 +243,27 @@ c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-*.*.*\src\debug\
 ```
 After the step above, the gem should be successfully compiled.
 
-# Helpful
+# Helpful stuff
+
+## Google Chrome extensions:
 
 ### Get Postman extension for Google Chrome
 https://www.getpostman.com/
+(for Chrome, not Mac)
 
 ### Get JSONView extension for Google Chrome
+https://chrome.google.com/webstore/category/extensions
+JSONView
+
+### Get Ghostery extension for Google Chrome
+
+### Get AdBlock Plus extension for Google Chrome
+
+## Terminal-related
 
 ### Get iTerm2
 http://iterm2.com/
 
 ### Set up git-aware-prompt for your terminal (Terminal, iTerm)
 https://github.com/jimeh/git-aware-prompt
+
