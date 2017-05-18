@@ -241,4 +241,17 @@ Before it finishes compiling copy webkit-server.exe to:
 ```
 c:\ruby23\lib\ruby\gems\2.3.0\gems\capybara-webkit-*.*.*\src\debug\  
 ```
-After the step above, the gem should be successfully compiled.  
+After the step above, the gem should be successfully compiled.
+
+# Helpful
+
+### Get Postman extension for Google Chrome
+https://www.getpostman.com/
+
+### Get JSONView extension for Google Chrome
+
+### Get iTerm2
+http://iterm2.com/
+
+### Set up git-aware-prompt for your terminal (Terminal, iTerm)
+https://github.com/jimeh/git-aware-prompt
