@@ -221,7 +221,7 @@ http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86
 Use the installer in the step above and install the QT 5.0.2 / MinGW 4.7 version.  
 Add this to your PATH environment variable:  
 ```
-c:\Qt\5.0.2\mingw47_32\bin\  
+C:\Qt\5.0.2\mingw47_32\bin   
 ```
 Execute this:
 ```ruby
