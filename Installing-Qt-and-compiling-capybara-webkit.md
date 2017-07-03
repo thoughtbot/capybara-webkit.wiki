@@ -56,7 +56,13 @@ Install Qt 5.5 with homebrew:
 The Homebrew formula for qt@5.5 is keg only which means binaries like `qmake` will not be symlinked into your 
 `/usr/local/bin` directory and therefore will not be available for `capybara-webkit`.
 
-To force Homebrew to symlink those binaries into your `/usr/local/bin` directory you can run: 
+Then add to your shell confirguration file:
+
+```shell
+ export PATH="$(brew --prefix qt@5.5)/bin:$PATH" >> ~/.bashrc
+```
+
+Or another solution, but not recommended because it will break on brew upgrade, is to force Homebrew to symlink those binaries into your `/usr/local/bin` directory: 
 
     brew link --force qt@5.5
 
