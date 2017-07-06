@@ -175,10 +175,10 @@ This pulls all the other dependencies, such as `qt5-base` and `openssl-1.0`, and
 You can compile the source code, but adding the epel repository is way faster and easier:
 
 ```
-sudo yum install epel-release
-sudo yum install qt5-qtwebkit-devel
+sudo yum install -y epel-release
+sudo yum install -y qt5-qtwebkit-devel
 QMAKE=/usr/lib64/qt5/bin/qmake gem install capybara-webkit
-echo "PATH=/usr/lib64/qt5/bin:$PATH" >> ~/.bash_profile
+echo 'PATH=/usr/lib64/qt5/bin:$PATH' >> ~/.bash_profile
 ```
 
 ### CentOS 6.7
@@ -191,7 +191,7 @@ sudo yum install qt5-qtwebkit-devel
 QMAKE=/usr/lib64/qt5/bin/qmake gem install capybara-webkit
 ```
 
-It's that easy! (If you want qmake to always work, add /usr/lib64/qt5/bin/ to your PATH variable)
+It's that easy! If you want qmake to always work, add /usr/lib64/qt5/bin/ to your PATH variable, such as shown in the CentOS 7 example.
 
 ### CentOS 5.8 (and possibly below)
 
