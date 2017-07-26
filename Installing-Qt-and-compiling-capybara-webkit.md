@@ -206,7 +206,12 @@ QMAKE=/usr/lib/qt5/bin/qmake gem install capybara-webkit
 
 ### FreeBSD
 
-If you know how to compile using Qt 5 under FreeBSD, please edit this page and add instructions.
+On FreeBSD 11.0:
+
+```
+sudo pkg install qt5-webkit qt5-qmake qt5-buildtools
+QMAKE=/usr/local/bin/qmake gem install capybara-webkit
+```
 
 ### Windows
 
