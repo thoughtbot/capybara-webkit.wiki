@@ -83,6 +83,10 @@ If the qmake on path is different, you can indicate the correct one with QMAKE e
 
     QMAKE=/opt/local/libexec/qt5/bin/qmake gem install capybara-webkit
 
+I also had to specify this for my ```bundle update``` to work (as no qmake was on my path):
+
+    QMAKE=/opt/local/libexec/qt5/bin/qmake bundle update capybara-webkit
+
 ### OS X Mavericks 10.9 and Mountain Lion 10.8
 
 #### Qt Official Distribution
