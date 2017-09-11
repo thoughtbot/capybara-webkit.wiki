@@ -71,6 +71,8 @@ After running this command you should get the following output:
     $ which qmake
     /usr/local/bin/qmake
 
+Make sure that you have xcode installed. Under Xcode preferences locations, make sure there is a version set. 
+
 #### Macports
 
 Install qt5 with macports:
