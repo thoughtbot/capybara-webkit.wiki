@@ -174,6 +174,13 @@ Having both qt4 and qt5 on your system at once might cause trouble when compilin
 
 This pulls all the other dependencies, such as `qt5-base` and `openssl-1.0`, and some `xcb`-related packages.
 
+### openSUSE Tumbleweed
+
+```
+zypper install libQt5WebKitWidgets-devel
+QMAKE=/usr/bin/qmake-qt5 gem install capybara-webkit
+```
+
 ### openSUSE 13.2, openSUSE Leap 42.1
 
     zypper install libqt4-devel libQtWebKit-devel
