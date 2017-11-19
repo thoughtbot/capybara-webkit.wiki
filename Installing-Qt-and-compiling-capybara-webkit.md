@@ -33,6 +33,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [Fedora 24, 25](#fedora-24-25)
 + [Gentoo Linux](#gentoo-linux)
 + [Arch Linux](#arch-linux)
++ [openSUSE Tumbleweed](#opensuse-tumbleweed)
 + [openSUSE 13.2, openSUSE Leap 42.1](#opensuse-132-opensuse-leap-421)
 + [CentOS 7](#centos-7)
 + [CentOS 6.7](#centos-67)
