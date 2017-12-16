@@ -50,6 +50,8 @@ Install with either homebrew or macports
 
 Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt project has dropped the WebKit bindings from binary releases in 5.6.
 
+Make sure that you have Xcode installed. Under Xcode preferences locations, make sure there is a version set. 
+
 Install Qt 5.5 with homebrew:
 
     brew install qt@5.5
@@ -62,7 +64,6 @@ Then add to your shell configuration file:
 ```shell
  echo 'export PATH="$(brew --prefix qt@5.5)/bin:$PATH"' >> ~/.bashrc
 ```
-
 Or another solution, but not recommended because it will break on brew upgrade, is to force Homebrew to symlink those binaries into your `/usr/local/bin` directory: 
 
     brew link --force qt@5.5
@@ -71,8 +72,6 @@ After running this command you should get the following output:
 
     $ which qmake
     /usr/local/bin/qmake
-
-Make sure that you have xcode installed. Under Xcode preferences locations, make sure there is a version set. 
 
 #### Macports
 
