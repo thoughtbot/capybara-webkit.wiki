@@ -19,7 +19,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     rm `which qmake` # IF it is linking to an old version 
 
 ### Table of Contents
-+ [macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10](#macos-sierra-1012-el-capitan-1011-and-yosemite-1010)
++ [macOS High Sierra 10.13, macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10](#macos-high-sierra-1013-macos-sierra-1012-el-capitan-1011-and-yosemite-1010)
     - [Homebrew](#homebrew)
     - [Macports](#macports)
 + [OS X Mavericks 10.9 and Mountain Lion 10.8](#os-x-mavericks-109-and-mountain-lion-108)
@@ -42,7 +42,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [FreeBSD](#freebsd)
 + [Windows](#windows)
 
-### macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10
+### macOS High Sierra 10.13, macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10
 
 Prerequisite: xcode and its command line tools
 
