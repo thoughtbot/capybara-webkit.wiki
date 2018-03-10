@@ -39,6 +39,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [CentOS 6.7](#centos-67)
 + [CentOS 5.8 (and possibly below)](#centos-58-and-possibly-below)
 + [Alpine Linux 3.4](#alpine-linux-34)
++ [Solus 3.99](#solus-399)
 + [FreeBSD](#freebsd)
 + [Windows](#windows)
 
@@ -219,6 +220,13 @@ If you know how to compile using Qt 5 under CentOS 5.8, please edit this page an
 ```
 apk add qt5-qtwebkit-dev
 QMAKE=/usr/lib/qt5/bin/qmake gem install capybara-webkit
+```
+
+### Solus 3.99
+
+```
+sudo eopkg install qt5-webkit-devel
+QMAKE=/usr/bin/qmake gem install capybara-webkit
 ```
 
 ### FreeBSD
