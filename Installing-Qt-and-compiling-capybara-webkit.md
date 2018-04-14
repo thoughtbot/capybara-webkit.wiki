@@ -71,6 +71,8 @@ Or another solution, but not recommended because it will break on brew upgrade, 
 
     brew link --force qt@5.5
 
+Restart your terminal.
+
 After running this command you should get the following output:
 
     $ which qmake
