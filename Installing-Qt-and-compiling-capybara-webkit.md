@@ -87,12 +87,15 @@ sudo port install qt5 qt5-qtwebkit # It's not qt5-mac anymore.
 
 (This seems to have installed ```qt5 qt5-qtwebkit @5.8.0_0``` for me but it built without problem, so the above comment about ```Qt 5.5``` being the last supported version does not appear to apply anymore. Maybe someone with better knowledge about Qt than me can clarify.)
 
-The default location for qt5's qmake is ```/opt/local/libexec/qt5/bin/qmake```.
+The default location for qt5's qmake is ```/opt/local/libexec/qt5/bin/qmake```. You can symlink it to a place in your ```PATH```. Like:
+
+    sudo ln -s /opt/local/libexec/qt5/bin/qmake /usr/local/bin/qmake
+
 If the qmake on path is different, you can indicate the correct one with QMAKE environment variable.
 
     QMAKE=/opt/local/libexec/qt5/bin/qmake gem install capybara-webkit
 
-I also had to specify this for my ```bundle update``` to work (as no qmake was on my path):
+It can also be done when bundle updating
 
     QMAKE=/opt/local/libexec/qt5/bin/qmake bundle update capybara-webkit
 
