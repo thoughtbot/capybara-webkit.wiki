@@ -77,7 +77,9 @@ After running this command you should get the following output:
 
     $ which qmake
     /usr/local/bin/qmake
-
+If it doesn't work you can try to create link to the binary folder with ln -s command:
+    
+    ln -s /usr/local/Cellar/qt@5.5/5.5.1_1/bin/qmake /usr/local/bin/qmake
 #### Macports
 
 Install qt5 with macports:
