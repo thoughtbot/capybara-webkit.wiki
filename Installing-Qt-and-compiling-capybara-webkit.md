@@ -67,6 +67,7 @@ Then add to your shell configuration file:
 ```shell
  echo 'export PATH="$(brew --prefix qt@5.5)/bin:$PATH"' >> ~/.bashrc
 ```
+
 Or another solution, but not recommended because it will break on brew upgrade, is to force Homebrew to symlink those binaries into your `/usr/local/bin` directory: 
 
     brew link --force qt@5.5
@@ -77,9 +78,19 @@ After running this command you should get the following output:
 
     $ which qmake
     /usr/local/bin/qmake
+
 If it doesn't work you can try to create link to the binary folder with ln -s command:
     
     ln -s /usr/local/Cellar/qt@5.5/5.5.1_1/bin/qmake /usr/local/bin/qmake
+
+If you don't want to modify your `PATH` variable for some reason, then you can also set the `qmake` path when running `gem install capybara-webkit`:
+
+    QMAKE="$(brew --prefix qt@5.5)/bin/qmake" gem install capybara-webkit
+
+It can also be done when bundle updating:
+
+    QMAKE="$(brew --prefix qt@5.5)/bin/qmake" bundle update capybara-webkit
+
 #### Macports
 
 Install qt5 with macports:
