@@ -45,7 +45,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 
 ### macOS High Sierra 10.13, macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10
 
-Prerequisite: XCode (Version 9.4) and its command line tools
+Prerequisite: XCode (Version 9.4) and its command line tools. 
 If you need to downgrade XCode follow this [link](https://medium.com/@tseboho/how-to-downgrade-xcode-4359df5158d5) 
 
 Install with either homebrew or macports
