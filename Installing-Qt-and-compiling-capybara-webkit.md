@@ -56,6 +56,13 @@ Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt proje
 
 Make sure that you have Xcode installed. Under Xcode preferences locations, make sure there is a version set. 
 
+Qt 5.5 was removed from homebrew in [this commit](https://github.com/Homebrew/homebrew-core/commit/360923286c0f1a6a1325ada578df030bf579009f). The previous/parent commit was [9ba3d6e](https://github.com/Homebrew/homebrew-core/commit/9ba3d6ef8891e5c15dbdc9333f857b13711d4e97).
+
+So, to be able to install Qt 5.5 with homebrew checkout the old commit first:
+
+    cd $( brew --prefix )/Homebrew
+    git checkout 9ba3d6ef8891e5c15dbdc9333f857b13711d4e97 Formula/qt@5.5.rb
+
 Install Qt 5.5 with homebrew:
 
     brew install qt@5.5
