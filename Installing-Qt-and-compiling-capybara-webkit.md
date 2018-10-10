@@ -64,6 +64,8 @@ So, to be able to install Qt 5.5 with homebrew checkout the old commit first:
     cd $( brew --prefix )/Homebrew/Library/Taps/homebrew/homebrew-core
     git checkout 9ba3d6ef8891e5c15dbdc9333f857b13711d4e97 Formula/qt@5.5.rb
 
+NOTE: If you got error `fatal: reference is not a tree: 9ba3d6ef8891e5c15dbdc9333f857b13711d4e97`, use `git fetch --unshallow` to complete git history.
+
 Install Qt 5.5 with homebrew:
 
     brew install qt@5.5
