@@ -79,7 +79,11 @@ Then add to your shell configuration file:
  echo 'export PATH="$(brew --prefix qt@5.5)/bin:$PATH"' >> ~/.bashrc
 ```
 
-Or another solution, but not recommended because it will break on brew upgrade, is to force Homebrew to symlink those binaries into your `/usr/local/bin` directory: 
+_**Alternate Solution (Not recommended)**_
+
+_This will break on `brew upgrade`._ 
+
+The solution is to force Homebrew to symlink those binaries into your `/usr/local/bin` directory: 
 
     brew link --force qt@5.5
 
