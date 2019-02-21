@@ -104,6 +104,10 @@ If you don't want to modify your `PATH` variable for some reason, then you can a
 
     QMAKE="$(brew --prefix qt@5.5)/bin/qmake" gem install capybara-webkit
 
+NOTE: If you get error: `Project ERROR: Xcode not set up properly. You may need to confirm the license agreement by running /usr/bin/xcodebuild.` run this command:
+
+    `sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer`
+
 It can also be done when bundle updating:
 
     QMAKE="$(brew --prefix qt@5.5)/bin/qmake" bundle update capybara-webkit
