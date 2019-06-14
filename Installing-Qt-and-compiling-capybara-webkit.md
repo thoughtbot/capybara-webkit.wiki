@@ -13,7 +13,7 @@ Thanks for contributing!
 capybara-webkit depends on a WebKit implementation from Qt, a cross-platform
 development toolkit. You'll need to download the Qt libraries to build and install the gem. You should install at least version 5.0, as the 4.8 series is now fairly old and contains a number of bugs that have since been fixed.
 
-If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against an older version of Qt. Make sure that the `qmake` in your `PATH` links to the latest version of Qt you have installed. Unistall the previous version if exists.
+If you get an error when building, along the lines of `fatal error: QObject: No such file or directory`, you might be attempting the build against an older version of Qt. Make sure that the `qmake` in your `PATH` links to the latest version of Qt you have installed. Uninstall the previous version if exists.
 
     which qmake # to see where it links
     rm `which qmake` # IF it is linking to an old version 
