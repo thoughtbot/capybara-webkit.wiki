@@ -192,7 +192,13 @@ Install Qt via [macports](http://www.macports.org/).
     sudo apt-get update
     sudo apt-get install g++ qt5-default libqt5webkit5-dev gstreamer1.0-plugins-base gstreamer1.0-tools gstreamer1.0-x
 
+If this command does not work then run following command:
+
+    sudo apt-get install qt-sdk
+
 [QtWebKit now requires gstreamer](https://github.com/thoughtbot/capybara-webkit/issues/782#issuecomment-157073749); without gstreamer you may get [`EOFError`s on `visit`](https://github.com/thoughtbot/capybara-webkit/issues/782).
+
+
 
 ### Fedora 24, 25
 
