@@ -1,0 +1,1 @@
+# ![](http://copycopter_client.gemspec)
