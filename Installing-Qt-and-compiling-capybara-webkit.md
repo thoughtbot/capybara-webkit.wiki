@@ -19,6 +19,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     rm `which qmake` # IF it is linking to an old version 
 
 ### Table of Contents
++ [macOS Mojave 10.14](#macOS-mojave-1014)
 + [macOS High Sierra 10.13, macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10](#macos-high-sierra-1013-macos-sierra-1012-el-capitan-1011-and-yosemite-1010)
     - [Homebrew](#homebrew)
     - [Macports](#macports)
@@ -42,6 +43,45 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [Solus 3.99](#solus-399)
 + [FreeBSD](#freebsd)
 + [Windows](#windows)
+
+### macOS Mojave 10.14
+Prerequisite: Xcode 10 (Tested with Xcode 10.3 and macOS 10.14.6)
+
+Qt 5.5 is the last version of Qt that capybara-webkit will support. The Qt project has dropped the WebKit bindings from binary releases in 5.6. Download and install Qt from this [link](https://download.qt.io/archive/qt/5.5/5.5.0/qt-opensource-mac-x64-clang-5.5.0.dmg). Be sure to uninstall completely any previous Qt install attempts.
+
+After installing Qt 5.5, open a terminal an add the Qt binaries to your path:
+
+```bash
+echo 'export PATH="$HOME/Qt5.5.0/5.5/clang_64/bin:$PATH"' >> ~/.bash_profile
+```
+Change the previous path to point to the folder where you installed Qt. Remember to restart your terminal after executing the previous command. Now test it:
+```bash
+which qmake
+```
+You should get something like `/Users/your_user/Qt5.5.0/5.5/clang_64/bin/qmake` or whatever place you have installed Qt. If you don't get anything is because qmake is not in your path (verify the previous step).
+
+Now, you need to find the file `Qt5.5.0/5.5/clang_64/mkspecs/features/mac/default_pre.prf` and replace:
+
+```isEmpty($$list($$system("/usr/bin/xcrun -find xcrun 2>/dev/null")))```
+
+With:
+
+```isEmpty($$list($$system("/usr/bin/xcrun -find xcodebuild 2>/dev/null")))```
+
+Now, test xcode build:
+
+```bash
+xcodebuild -version
+```
+
+You should get something like "Xcode 10.3 Build version 10G8". If you get `xcode-select: error: tool 'xcodebuild' requires Xcode, but active developer directory '/Library/Developer/CommandLineTools' is a command line tools instance`, fix it running:
+
+```bash
+sudo xcode-select -switch /Applications/Xcode.app/Contents/Developer
+```
+
+Now try to install the gem again.
+
 
 ### macOS High Sierra 10.13, macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10
 
