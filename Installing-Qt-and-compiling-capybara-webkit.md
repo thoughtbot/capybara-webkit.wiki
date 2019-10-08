@@ -19,6 +19,7 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
     rm `which qmake` # IF it is linking to an old version 
 
 ### Table of Contents
++ [macOS Catalina 10.15](#macOS-catalina-1015)
 + [macOS Mojave 10.14](#macOS-mojave-1014)
 + [macOS High Sierra 10.13, macOS Sierra 10.12, El Capitan 10.11 and Yosemite 10.10](#macos-high-sierra-1013-macos-sierra-1012-el-capitan-1011-and-yosemite-1010)
     - [Homebrew](#homebrew)
@@ -43,6 +44,9 @@ If you get an error when building, along the lines of `fatal error: QObject: No 
 + [Solus 3.99](#solus-399)
 + [FreeBSD](#freebsd)
 + [Windows](#windows)
+
+### macOS Catalina 10.15
+The instructions for High Sierra (10.13) work for Catalina. Tested on a clean Catalina install with Xcode 11.1. Note that you need both the command line tools as well as the full Xcode installed. You will encounter several of the errors mentioned in the 10.13 install instruction, but the mitigations mentioned there work, so read them carefully.
 
 ### macOS Mojave 10.14
 Prerequisite: Xcode 10 (Tested with Xcode 10.3 and macOS 10.14.6)
