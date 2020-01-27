@@ -122,7 +122,7 @@ The Homebrew formula for qt@5.5 is keg only which means binaries like `qmake` wi
 Then add to your shell configuration file:
 
 ```shell
- echo 'export PATH="$(brew --prefix qt@5.5)/bin:$PATH"' >> ~/.bashrc
+ echo 'export PATH="$(brew --prefix qt@5.5)/bin:$PATH"' >> ~/.zshrc
 ```
 
 _**Alternate Solution (Not recommended)**_
